@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Horror movie watch</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<style>
+:root {
+  --bg: #0f0d0d; --panel: #181414; --line: #2e2626; --fg: #efe8e6; --muted: #a39592;
+  --red: #d33a2c; --bar-muted: #5a4e4c; --grid: #2a2222; --pop: #221c1c;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --serif: Georgia, "Times New Roman", serif;
+  --r: 10px;
+}
+@media (prefers-color-scheme: light) {
+  :root { --bg: #faf7f6; --panel: #ffffff; --line: #e6dedc; --fg: #1d1716; --muted: #6f6361; --bar-muted: #c9bfbd; --grid: #eee8e6; --pop: #ffffff; --red: #b8281c; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--sans); }
+.hm { max-width: 1100px; margin: 0 auto; padding: 28px 18px 48px; display: flex; flex-direction: column; gap: 22px; }
+.hm-kicker { color: var(--red); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; margin: 0 0 4px; }
+.hm-title { font-family: var(--serif); font-weight: 400; font-size: 36px; margin: 0; line-height: 1.15; }
+.hm-lede { margin: 10px 0 0; font-size: 16px; line-height: 1.5; max-width: 60ch; }
+.hm-lede b { font-weight: 600; }
+.hm-updated { color: var(--muted); font-size: 12px; margin: 6px 0 0; }
+.hm-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; }
+.hm-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 18px; min-width: 0; }
+.hm-card h2, .hm-card h3 { margin: 0; font-size: 15px; font-weight: 600; }
+.hm-win { color: var(--muted); font-size: 12px; margin-top: 2px; }
+.hm-big { font-family: var(--serif); font-size: 44px; line-height: 1.1; margin-top: 8px; font-variant-numeric: tabular-nums; }
+.hm-tile-up .hm-big { color: var(--red); }
+.hm-chart { position: relative; min-height: 240px; margin-top: 12px; }
+.hm-chart svg { display: block; width: 100%; }
+.hm-chart .tick text { fill: var(--muted); font-size: 11px; }
+.hm-chart .domain, .hm-chart .tick line { stroke: var(--line); }
+.hm-tip { position: absolute; pointer-events: none; background: var(--pop); border: 1px solid var(--line); box-shadow: 0 6px 20px rgba(0,0,0,.25); border-radius: 8px; padding: 8px 12px; font-size: 12px; max-width: 260px; z-index: 2; }
+.hm-tip b { display: block; margin-bottom: 4px; }
+.hm-tip div { color: var(--muted); line-height: 1.4; }
+.hm-legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: 12px; color: var(--muted); margin-top: 8px; }
+.hm-sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+.hm-controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; }
+.hm-tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+.hm-tab { font: inherit; font-size: 14px; background: transparent; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; cursor: pointer; }
+.hm-tab.is-on { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+.hm-search { font: inherit; font-size: 14px; background: var(--bg); color: var(--fg); border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; width: 240px; max-width: 100%; }
+.hm-tablewrap { overflow-x: auto; margin-top: 12px; }
+.hm-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.hm-table th { text-align: left; font-weight: 600; color: var(--muted); font-size: 12px; padding: 6px 10px 6px 0; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.hm-table td { padding: 9px 10px 9px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.hm-d { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.hm-t { font-weight: 600; min-width: 140px; }
+.hm-m { color: var(--muted); font-size: 12px; min-width: 120px; }
+.hm-cd { white-space: nowrap; color: var(--red); font-size: 12px; }
+.hm-table a { color: var(--muted); font-size: 12px; }
+.hm-empty { color: var(--muted); padding: 12px 0; }
+.hm-note { color: var(--muted); font-size: 12px; margin: 6px 0 0; }
+footer { color: var(--muted); font-size: 12px; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="hm">
+  <header>
+    <p class="hm-kicker">Horror only</p>
+    <h1 class="hm-title">Horror movie watch</h1>
+    <p class="hm-lede">Next up: <b id="next-title">—</b>, opening <span id="next-date">—</span> (<span id="next-days">—</span> days away).</p>
+    <p class="hm-updated">List updated <span id="updated">—</span>. Release dates shift often, especially for smaller films.</p>
+  </header>
+
+  <div class="hm-tiles">
+    <div class="hm-card"><h2>Released</h2><div class="hm-win">Last 12 months</div><div class="hm-big" id="c-released">—</div></div>
+    <div class="hm-card hm-tile-up"><h2>Dated and coming</h2><div class="hm-win">Any date after today</div><div class="hm-big" id="c-upcoming">—</div></div>
+    <div class="hm-card"><h2>Announced, no date</h2><div class="hm-win">In development or year only</div><div class="hm-big" id="c-announced">—</div></div>
+  </div>
+
+  <div class="hm-card">
+    <h3>Horror releases by month</h3>
+    <div class="hm-win">From 12 months ago through the last dated film, US dates</div>
+    <div class="hm-chart" id="chart"></div>
+    <div class="hm-legend"><span><i class="hm-sw" style="background:var(--bar-muted)"></i>Released</span><span><i class="hm-sw" style="background:var(--red)"></i>Coming</span></div>
+  </div>
+
+  <div class="hm-card">
+    <div class="hm-controls">
+      <div class="hm-tabs" role="tablist">
+        <button class="hm-tab is-on" data-tab="coming-up" role="tab" aria-selected="true">Coming up</button>
+        <button class="hm-tab" data-tab="announced" role="tab" aria-selected="false">Announced</button>
+        <button class="hm-tab" data-tab="released" role="tab" aria-selected="false">Released this past year</button>
+      </div>
+      <input class="hm-search" id="search" type="search" placeholder="Search title, director, studio" aria-label="Search films">
+    </div>
+    <section class="hm-sec" id="coming-up">
+      <p class="hm-note">Soonest first.</p>
+      <div class="hm-tablewrap"><table class="hm-table"><thead><tr><th>Opens</th><th>Countdown</th><th>Title</th><th>Where</th><th>Director</th><th>Notes</th><th>Source</th></tr></thead><tbody id="rows-up"></tbody></table></div>
+    </section>
+    <section class="hm-sec" id="announced" hidden>
+      <p class="hm-note">Confirmed or reported in development, without a firm day yet.</p>
+      <div class="hm-tablewrap"><table class="hm-table"><thead><tr><th>Expected</th><th>Title</th><th>Where</th><th>Director</th><th>Notes</th><th>Source</th></tr></thead><tbody id="rows-ann"></tbody></table></div>
+    </section>
+    <section class="hm-sec" id="released" hidden>
+      <p class="hm-note">Newest first. Streaming notes are as of the update date above.</p>
+      <div class="hm-tablewrap"><table class="hm-table"><thead><tr><th>Released</th><th>Title</th><th>Where</th><th>Director</th><th>Notes</th><th>Source</th></tr></thead><tbody id="rows-rel"></tbody></table></div>
+    </section>
+  </div>
+
+  <footer><span id="source-line">Loading films…</span><br>This product uses the TMDB API but is not endorsed or certified by TMDB. Announced titles without dates are kept by hand in announced.json.</footer>
+</div>
+
+<script>
+
+function render(FILMS) {
+
+
+const DAY = 864e5;
+const now = new Date();
+const today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+const ts = (s) => Date.parse(s + 'T00:00:00Z');
+const fdate = (s) => d3.utcFormat('%b %-d, %Y')(d3.utcParse('%Y-%m-%d')(s));
+const status = (f) => !f.date ? 'announced' : (ts(f.date) > today ? 'upcoming' : (ts(f.date) >= today - 365 * DAY ? 'released' : 'old'));
+let query = '';
+const matches = (f) => !query || [f.title, f.director, f.platform, f.note].some((v) => v && v.toLowerCase().includes(query));
+
+// Tiles and next-up line
+const counts = { released: 0, upcoming: 0, announced: 0 };
+FILMS.forEach((f) => { const s = status(f); if (s in counts) counts[s]++; });
+for (const k in counts) document.getElementById('c-' + k).textContent = counts[k];
+const next = FILMS.filter((f) => status(f) === 'upcoming').sort((a, b) => a.date.localeCompare(b.date))[0];
+if (next) {
+  document.getElementById('next-title').textContent = next.title;
+  document.getElementById('next-date').textContent = fdate(next.date);
+  document.getElementById('next-days').textContent = Math.round((ts(next.date) - today) / DAY);
+}
+
+// Monthly data
+function monthly() {
+  const dated = FILMS.filter((f) => f.date && ts(f.date) >= today - 365 * DAY);
+  const last = dated.map((f) => f.date).sort().pop();
+  if (!last) return [];
+  const start = new Date(today - 365 * DAY);
+  let y = start.getUTCFullYear(), m = start.getUTCMonth();
+  const endY = +last.slice(0, 4), endM = +last.slice(5, 7) - 1;
+  const rows = [];
+  while (y < endY || (y === endY && m <= endM)) {
+    const key = y + '-' + String(m + 1).padStart(2, '0');
+    const inM = dated.filter((f) => f.date.slice(0, 7) === key);
+    rows.push({ month: key, released: inM.filter((f) => ts(f.date) <= today).length, upcoming: inM.filter((f) => ts(f.date) > today).length, titles: inM.map((f) => f.title).join(' · ') });
+    m++; if (m > 11) { m = 0; y++; }
+  }
+  return rows;
+}
+const MONTHS = monthly();
+
+function drawChart() {
+  const el = document.getElementById('chart');
+  el.replaceChildren();
+  if (!MONTHS.length) return;
+  const W = Math.max(280, el.clientWidth), H = 230, mg = { top: 10, right: 8, bottom: 26, left: 28 };
+  const iw = W - mg.left - mg.right, ih = H - mg.top - mg.bottom;
+  const x = d3.scaleBand().domain(MONTHS.map((r) => r.month)).range([0, iw]).padding(0.2);
+  const y = d3.scaleLinear().domain([0, d3.max(MONTHS, (r) => r.released + r.upcoming) || 1]).nice().range([ih, 0]);
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img').attr('aria-label', 'Horror releases per month, released versus coming');
+  const g = svg.append('g').attr('transform', `translate(${mg.left},${mg.top})`);
+  g.append('g').call(d3.axisLeft(y).ticks(4).tickSize(-iw).tickFormat('')).call((s) => { s.select('.domain').remove(); s.selectAll('line').style('stroke', 'var(--grid)'); });
+  g.append('g').call(d3.axisLeft(y).ticks(4).tickFormat(d3.format('d')));
+  const lab = (k) => d3.utcFormat("%b '%y")(new Date(Date.UTC(+k.slice(0, 4), +k.slice(5, 7) - 1, 1)));
+  const step = Math.max(1, Math.ceil(MONTHS.length / Math.max(2, Math.floor(iw / 58))));
+  g.append('g').attr('transform', `translate(0,${ih})`).call(d3.axisBottom(x).tickValues(MONTHS.map((r) => r.month).filter((_, i) => i % step === 0)).tickFormat(lab).tickSizeOuter(0));
+  const bars = g.append('g').selectAll('g').data(MONTHS).join('g').attr('transform', (r) => `translate(${x(r.month)},0)`);
+  bars.append('rect').attr('width', x.bandwidth()).attr('y', (r) => y(r.released)).attr('height', (r) => ih - y(r.released)).style('fill', 'var(--bar-muted)');
+  bars.append('rect').attr('width', x.bandwidth()).attr('y', (r) => y(r.released + r.upcoming)).attr('height', (r) => y(r.released) - y(r.released + r.upcoming)).style('fill', 'var(--red)');
+  const tip = d3.select(el).append('div').attr('class', 'hm-tip').style('display', 'none');
+  bars.append('rect').attr('width', x.step()).attr('x', -(x.step() - x.bandwidth()) / 2).attr('height', ih).attr('fill', 'transparent')
+    .on('pointerenter pointermove', (ev, r) => {
+      const n = r.released + r.upcoming;
+      tip.style('display', null).selectAll('*').remove();
+      tip.append('b').text(`${lab(r.month)}: ${n} film${n === 1 ? '' : 's'}`);
+      tip.append('div').text(r.titles || 'None listed');
+      const [px, py] = d3.pointer(ev, el);
+      const tw = tip.node().offsetWidth;
+      tip.style('left', Math.max(0, Math.min(px + 12, el.clientWidth - tw)) + 'px').style('top', Math.max(0, py - 10) + 'px');
+    })
+    .on('pointerleave', () => tip.style('display', 'none'));
+}
+
+// Tables
+function td(tr, cls, text) { const c = document.createElement('td'); if (cls) c.className = cls; c.textContent = text || ''; tr.append(c); }
+function srcTd(tr, url) {
+  const c = document.createElement('td');
+  if (/^https?:\/\//.test(url || '')) { const a = document.createElement('a'); a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = new URL(url).hostname.replace(/^www\./, ''); c.append(a); }
+  tr.append(c);
+}
+function fill(id, cols, want, sorter, build) {
+  const tb = document.getElementById(id);
+  tb.replaceChildren();
+  const list = FILMS.filter((f) => status(f) === want && matches(f)).sort(sorter);
+  if (!list.length) { const tr = document.createElement('tr'); const c = document.createElement('td'); c.colSpan = cols; c.className = 'hm-empty'; c.textContent = query ? 'No films match that search.' : 'Nothing here yet.'; tr.append(c); tb.append(tr); return; }
+  list.forEach((f) => { const tr = document.createElement('tr'); build(tr, f); tb.append(tr); });
+}
+function drawTables() {
+  fill('rows-up', 7, 'upcoming', (a, b) => a.date.localeCompare(b.date), (tr, f) => {
+    const days = Math.round((ts(f.date) - today) / DAY);
+    td(tr, 'hm-d', fdate(f.date)); td(tr, 'hm-cd', days === 1 ? 'tomorrow' : `in ${d3.format(',')(days)} days`);
+    td(tr, 'hm-t', f.title); td(tr, 'hm-m', f.platform); td(tr, 'hm-m', f.director); td(tr, 'hm-m', f.note); srcTd(tr, f.source);
+  });
+  fill('rows-ann', 6, 'announced', (a, b) => (a.when === 'TBA') - (b.when === 'TBA') || a.title.localeCompare(b.title), (tr, f) => {
+    td(tr, 'hm-d', f.when); td(tr, 'hm-t', f.title); td(tr, 'hm-m', f.platform); td(tr, 'hm-m', f.director); td(tr, 'hm-m', f.note); srcTd(tr, f.source);
+  });
+  fill('rows-rel', 6, 'released', (a, b) => b.date.localeCompare(a.date), (tr, f) => {
+    td(tr, 'hm-d', fdate(f.date)); td(tr, 'hm-t', f.title); td(tr, 'hm-m', f.platform); td(tr, 'hm-m', f.director); td(tr, 'hm-m', f.note); srcTd(tr, f.source);
+  });
+}
+
+// Tabs and search
+const tabs = [...document.querySelectorAll('.hm-tab')], secs = [...document.querySelectorAll('.hm-sec')];
+function show(id) {
+  if (!secs.some((s) => s.id === id)) return;
+  secs.forEach((s) => { s.hidden = s.id !== id; });
+  tabs.forEach((b) => { const on = b.dataset.tab === id; b.classList.toggle('is-on', on); b.setAttribute('aria-selected', on); });
+}
+tabs.forEach((b) => b.addEventListener('click', () => { show(b.dataset.tab); history.replaceState(null, '', '#' + b.dataset.tab); }));
+if (location.hash) show(location.hash.slice(1));
+document.getElementById('search').addEventListener('input', (e) => { query = e.target.value.trim().toLowerCase(); drawTables(); });
+
+drawChart(); drawTables();
+let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(drawChart, 150); });
+
+}
+
+fetch('films.json', { cache: 'no-store' })
+  .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then((d) => {
+    const when = d.generated_at ? new Date(d.generated_at) : null;
+    document.getElementById('updated').textContent = when ? when.toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' }) : 'unknown';
+    document.getElementById('source-line').textContent = d.data_source === 'TMDB' ? 'Release data from TMDB, refreshed daily.' : 'Starter list compiled by hand; it will switch to TMDB data after the first refresh.';
+    render(d.films || []);
+  })
+  .catch(() => {
+    document.getElementById('source-line').textContent = 'Could not load films.json.';
+  });
+</script>
+</body>
+</html>
