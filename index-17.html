@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Horror movie watch</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<style>
+:root {
+  --night: #1b1320;
+  --panel: #241a2a;
+  --line: #3a2c40;
+  --bone: #ede6da;
+  --dim: #a595a8;
+  --coming: #f0a23a;
+  --blood: #d2344a;
+  --past: #4e3d55;
+  --grid: #2e2234;
+  --display: "Big Shoulders Display", "Arial Narrow", Impact, sans-serif;
+  --body: "Atkinson Hyperlegible", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { background: var(--night); }
+body { margin: 0; color: var(--bone); font-family: var(--body); font-size: 16px; line-height: 1.5;
+  background:
+    radial-gradient(120% 60% at 0% 0%, rgba(240,162,58,.07), transparent 60%),
+    var(--night); min-height: 100vh; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--coming); outline-offset: 2px; }
+
+.hm { max-width: 1080px; margin: 0 auto; padding: 40px 20px 64px; }
+
+/* Masthead: the one loud thing */
+.hm-mast { position: relative; padding-bottom: 28px; border-bottom: 3px solid var(--bone); }
+.hm-title { font-family: var(--display); font-weight: 900; text-transform: uppercase; margin: 0;
+  font-size: clamp(56px, 13vw, 148px); line-height: .82; letter-spacing: -.01em;
+  text-shadow: 3px 0 rgba(210,52,74,.85), -3px 0 rgba(90,200,215,.55); }
+.hm-title span { display: block; }
+.hm-title span:nth-child(2) { padding-left: .55em; }
+.hm-mast::after { content: ""; position: absolute; inset: 0 0 3px 0; pointer-events: none;
+  background: repeating-linear-gradient(to bottom, rgba(0,0,0,.18) 0 1px, transparent 1px 3px); }
+@media (prefers-reduced-motion: no-preference) {
+  .hm-title { animation: tracking 700ms steps(7) 1; }
+  @keyframes tracking {
+    0% { transform: translateX(-6px) skewX(-6deg); text-shadow: 10px 0 rgba(210,52,74,.9), -10px 0 rgba(90,200,215,.7); }
+    40% { transform: translateX(4px); clip-path: inset(30% 0 40% 0); }
+    60% { transform: translateX(-2px); clip-path: none; }
+    100% { transform: none; }
+  }
+}
+.hm-next { font-family: var(--display); font-weight: 700; font-size: clamp(24px, 3.6vw, 36px); line-height: 1.15;
+  margin: 26px 0 0; max-width: 34ch; }
+.hm-next b { color: var(--coming); font-weight: 900; }
+.hm-updated { color: var(--dim); font-size: 13px; margin: 10px 0 0; }
+
+/* Released-tab stats: set as a sentence, not tiles */
+.hm-tiles { display: flex; flex-wrap: wrap; gap: 8px 40px; align-items: baseline; margin-top: 28px; }
+.hm-stat { display: flex; align-items: baseline; gap: 12px; }
+.hm-big { font-family: var(--display); font-weight: 900; font-size: 64px; line-height: 1; font-variant-numeric: tabular-nums; }
+.hm-stat-seen .hm-big { color: var(--bone); }
+.hm-stat-label { color: var(--dim); max-width: 18ch; line-height: 1.3; }
+
+/* Chart */
+.hm-block { margin-top: 44px; }
+.hm-h { font-family: var(--display); font-weight: 700; font-size: 28px; line-height: 1.1; margin: 0; }
+.hm-sub { color: var(--dim); font-size: 14px; margin: 4px 0 0; }
+.hm-chart { position: relative; min-height: 240px; margin-top: 14px; }
+.hm-chart svg { display: block; width: 100%; }
+.hm-chart .tick text { fill: var(--dim); font-family: var(--body); font-size: 12px; }
+.hm-chart .domain, .hm-chart .tick line { stroke: var(--line); }
+.hm-tip { position: absolute; pointer-events: none; background: var(--bone); color: var(--night); border-radius: 2px;
+  padding: 8px 12px; font-size: 13px; max-width: 260px; z-index: 2; box-shadow: 4px 4px 0 var(--blood); }
+.hm-tip b { display: block; margin-bottom: 2px; }
+.hm-tip div { line-height: 1.35; }
+.hm-legend { display: flex; gap: 18px; flex-wrap: wrap; font-size: 13px; color: var(--dim); margin-top: 6px; }
+.hm-sw { display: inline-block; width: 12px; height: 12px; margin-right: 6px; vertical-align: -1px; }
+
+/* Lists */
+.hm-lists { margin-top: 48px; }
+.hm-controls { display: flex; flex-wrap: wrap; gap: 14px; align-items: end; justify-content: space-between; border-bottom: 1px solid var(--line); }
+.hm-tabs { display: flex; gap: 22px; flex-wrap: wrap; }
+.hm-tab { font-family: var(--display); font-weight: 700; font-size: 24px; line-height: 1; background: none; border: 0; color: var(--dim); white-space: nowrap;
+  padding: 0 0 10px; border-bottom: 4px solid transparent; margin-bottom: -1px; cursor: pointer; }
+.hm-tab:hover { color: var(--bone); }
+.hm-tab.is-on { color: var(--bone); border-bottom-color: var(--coming); }
+.hm-right { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; padding-bottom: 10px; }
+.hm-select, .hm-search { font: inherit; font-size: 14px; color: var(--bone); background: var(--panel); border: 1px solid var(--line); border-radius: 2px; padding: 7px 10px; }
+.hm-search { width: 230px; max-width: 100%; }
+.hm-search::placeholder { color: var(--dim); }
+.hm-mytally { color: var(--dim); font-size: 13px; margin: 14px 0 0; }
+.hm-note { color: var(--dim); font-size: 13px; margin: 4px 0 0; }
+.hm-tablewrap { overflow-x: auto; margin-top: 10px; }
+.hm-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.hm-table th { text-align: left; font-weight: 400; color: var(--dim); font-size: 13px; padding: 8px 14px 8px 0; white-space: nowrap; }
+.hm-table td { padding: 12px 14px 12px 0; border-top: 1px solid var(--line); vertical-align: middle; }
+.hm-table tbody tr:hover td { background: rgba(237,230,218,.03); }
+.hm-d { white-space: nowrap; font-variant-numeric: tabular-nums; color: var(--dim); }
+.hm-t { font-family: var(--display); font-weight: 700; font-size: 21px; line-height: 1.1; min-width: 160px; }
+.hm-m { color: var(--dim); font-size: 14px; min-width: 120px; }
+.hm-cd { white-space: nowrap; color: var(--coming); font-weight: 700; font-variant-numeric: tabular-nums; }
+.hm-table a { color: var(--dim); font-size: 13px; text-underline-offset: 3px; }
+.hm-table a:hover { color: var(--bone); }
+.hm-empty { color: var(--dim); padding: 20px 0; }
+
+/* Markers: round rental stickers */
+.hm-mine { white-space: nowrap; width: 1%; }
+.hm-mk { font: inherit; font-size: 16px; line-height: 1; width: 34px; height: 34px; border-radius: 50%; border: 1.5px dashed var(--line);
+  background: transparent; color: var(--dim); cursor: pointer; margin-right: 6px; }
+.hm-mk:hover { border-color: var(--dim); color: var(--bone); }
+.hm-mk.want.on { color: var(--night); background: var(--blood); border: 1.5px solid var(--blood); color: #fff; }
+.hm-mk.seen.on { color: var(--night); background: var(--bone); border: 1.5px solid var(--bone); }
+@media (prefers-reduced-motion: no-preference) { .hm-mk.on { animation: stick 180ms ease-out 1; } @keyframes stick { from { transform: scale(.7) rotate(-12deg); } } }
+tr.is-seen .hm-t { color: var(--dim); text-decoration: line-through; text-decoration-color: rgba(165,149,168,.5); text-decoration-thickness: 2px; }
+tr.is-want .hm-t { color: var(--bone); }
+tr.is-want td:first-child { box-shadow: inset 3px 0 0 var(--blood); padding-left: 10px; }
+
+footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--dim); font-size: 13px; line-height: 1.6; }
+
+@media (max-width: 640px) {
+  .hm { padding-top: 28px; }
+  .hm-tabs { flex-wrap: nowrap; gap: 16px; overflow-x: auto; width: 100%; scrollbar-width: none; }
+  .hm-tab { font-size: 20px; }
+  .hm-right { width: 100%; }
+  .hm-search { flex: 1; width: auto; }
+  .hm-table th:last-child, .hm-table td:last-child { display: none; }
+  .hm-big { font-size: 52px; }
+  .hm-t { font-size: 19px; min-width: 130px; }
+}
+</style>
+</head>
+<body>
+<div class="hm">
+  <header class="hm-mast">
+    <h1 class="hm-title" aria-label="Horror movie watch"><span>Horror movie</span><span>watch</span></h1>
+  </header>
+  <p class="hm-next"><span id="next-title">—</span> opens <span id="next-date">—</span>, in <b><span id="next-days">—</span> days</b>.</p>
+  <p class="hm-updated">List updated <span id="updated">—</span>. Release dates shift often, especially for smaller films.</p>
+
+  <div class="hm-tiles" id="released-tiles" hidden>
+    <div class="hm-stat"><div class="hm-big" id="c-released">—</div><div class="hm-stat-label">released in the last 12 months</div></div>
+    <div class="hm-stat hm-stat-seen"><div class="hm-big" id="c-seen">—</div><div class="hm-stat-label">of those you have seen</div></div>
+  </div>
+
+  <section class="hm-block" aria-labelledby="chart-h">
+    <h2 class="hm-h" id="chart-h">Releases by month</h2>
+    <p class="hm-sub">From a year ago through the last dated film, by US release date.</p>
+    <div class="hm-chart" id="chart"></div>
+    <div class="hm-legend"><span><i class="hm-sw" style="background:var(--past)"></i>Released</span><span><i class="hm-sw" style="background:var(--coming)"></i>Coming</span></div>
+  </section>
+
+  <section class="hm-lists">
+    <div class="hm-controls">
+      <div class="hm-tabs" role="tablist">
+        <button class="hm-tab is-on" data-tab="coming-up" role="tab" aria-selected="true">Coming up</button>
+        <button class="hm-tab" data-tab="announced" role="tab" aria-selected="false">Announced</button>
+        <button class="hm-tab" data-tab="released" role="tab" aria-selected="false">Released this past year</button>
+      </div>
+      <div class="hm-right">
+        <select class="hm-select" id="mine-filter" aria-label="Show">
+          <option value="all">All films</option>
+          <option value="want">Want to see</option>
+          <option value="seen">Seen</option>
+          <option value="unseen">Not seen yet</option>
+        </select>
+        <input class="hm-search" id="search" type="search" placeholder="Search title, director, studio" aria-label="Search films">
+      </div>
+    </div>
+    <p class="hm-mytally" id="my-tally">Tap ☆ to save a film you want to see. On the Released tab, tap ✓ once you have seen it. Marks are saved in this browser.</p>
+    <section class="hm-sec" id="coming-up">
+      <p class="hm-note">Soonest first.</p>
+      <div class="hm-tablewrap"><table class="hm-table"><thead><tr><th class="hm-mine">Mine</th><th>Opens</th><th>Countdown</th><th>Title</th><th>Where</th><th>Director</th><th>Source</th></tr></thead><tbody id="rows-up"></tbody></table></div>
+    </section>
+    <section class="hm-sec" id="announced" hidden>
+      <p class="hm-note">Confirmed or reported in development, without a firm day yet.</p>
+      <div class="hm-tablewrap"><table class="hm-table"><thead><tr><th>Expected</th><th>Title</th><th>Where</th><th>Director</th><th>Source</th></tr></thead><tbody id="rows-ann"></tbody></table></div>
+    </section>
+    <section class="hm-sec" id="released" hidden>
+      <p class="hm-note">Newest first.</p>
+      <div class="hm-tablewrap"><table class="hm-table"><thead><tr><th class="hm-mine">Mine</th><th>Released</th><th>Title</th><th>Where</th><th>Director</th><th>Source</th></tr></thead><tbody id="rows-rel"></tbody></table></div>
+    </section>
+  </section>
+
+  <footer><span id="source-line">Loading films…</span><br>This product uses the TMDB API but is not endorsed or certified by TMDB. Announced titles without dates are kept by hand in announced.json.</footer>
+</div>
+
+<script>
+function render(FILMS) {
+
+
+const DAY = 864e5;
+const now = new Date();
+const today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+const ts = (s) => Date.parse(s + 'T00:00:00Z');
+const fdate = (s) => d3.utcFormat('%b %-d, %Y')(d3.utcParse('%Y-%m-%d')(s));
+const status = (f) => !f.date ? 'announced' : (ts(f.date) > today ? 'upcoming' : (ts(f.date) >= today - 365 * DAY ? 'released' : 'old'));
+let query = '';
+const matches = (f) => !query || [f.title, f.director, f.platform].some((v) => v && v.toLowerCase().includes(query));
+
+// Tiles and next-up line
+document.getElementById('c-released').textContent = FILMS.filter((f) => status(f) === 'released').length;
+const next = FILMS.filter((f) => status(f) === 'upcoming').sort((a, b) => a.date.localeCompare(b.date))[0];
+if (next) {
+  document.getElementById('next-title').textContent = next.title;
+  document.getElementById('next-date').textContent = fdate(next.date);
+  document.getElementById('next-days').textContent = Math.round((ts(next.date) - today) / DAY);
+}
+
+// Monthly data
+function monthly() {
+  const dated = FILMS.filter((f) => f.date && ts(f.date) >= today - 365 * DAY);
+  const last = dated.map((f) => f.date).sort().pop();
+  if (!last) return [];
+  const start = new Date(today - 365 * DAY);
+  let y = start.getUTCFullYear(), m = start.getUTCMonth();
+  const endY = +last.slice(0, 4), endM = +last.slice(5, 7) - 1;
+  const rows = [];
+  while (y < endY || (y === endY && m <= endM)) {
+    const key = y + '-' + String(m + 1).padStart(2, '0');
+    const inM = dated.filter((f) => f.date.slice(0, 7) === key);
+    rows.push({ month: key, released: inM.filter((f) => ts(f.date) <= today).length, upcoming: inM.filter((f) => ts(f.date) > today).length, titles: inM.map((f) => f.title).join(' · ') });
+    m++; if (m > 11) { m = 0; y++; }
+  }
+  return rows;
+}
+const MONTHS = monthly();
+
+function drawChart() {
+  const el = document.getElementById('chart');
+  el.replaceChildren();
+  if (!MONTHS.length) return;
+  const W = Math.max(280, el.clientWidth), H = 230, mg = { top: 10, right: 8, bottom: 26, left: 28 };
+  const iw = W - mg.left - mg.right, ih = H - mg.top - mg.bottom;
+  const x = d3.scaleBand().domain(MONTHS.map((r) => r.month)).range([0, iw]).padding(0.2);
+  const y = d3.scaleLinear().domain([0, d3.max(MONTHS, (r) => r.released + r.upcoming) || 1]).nice().range([ih, 0]);
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img').attr('aria-label', 'Horror releases per month, released versus coming');
+  const g = svg.append('g').attr('transform', `translate(${mg.left},${mg.top})`);
+  g.append('g').call(d3.axisLeft(y).ticks(4).tickSize(-iw).tickFormat('')).call((s) => { s.select('.domain').remove(); s.selectAll('line').style('stroke', 'var(--grid)'); });
+  g.append('g').call(d3.axisLeft(y).ticks(4).tickFormat(d3.format('d')));
+  const lab = (k) => d3.utcFormat("%b '%y")(new Date(Date.UTC(+k.slice(0, 4), +k.slice(5, 7) - 1, 1)));
+  const step = Math.max(1, Math.ceil(MONTHS.length / Math.max(2, Math.floor(iw / 58))));
+  g.append('g').attr('transform', `translate(0,${ih})`).call(d3.axisBottom(x).tickValues(MONTHS.map((r) => r.month).filter((_, i) => i % step === 0)).tickFormat(lab).tickSizeOuter(0));
+  const bars = g.append('g').selectAll('g').data(MONTHS).join('g').attr('transform', (r) => `translate(${x(r.month)},0)`);
+  bars.append('rect').attr('width', x.bandwidth()).attr('y', (r) => y(r.released)).attr('height', (r) => ih - y(r.released)).style('fill', 'var(--past)');
+  bars.append('rect').attr('width', x.bandwidth()).attr('y', (r) => y(r.released + r.upcoming)).attr('height', (r) => y(r.released) - y(r.released + r.upcoming)).style('fill', 'var(--coming)');
+  const tip = d3.select(el).append('div').attr('class', 'hm-tip').style('display', 'none');
+  bars.append('rect').attr('width', x.step()).attr('x', -(x.step() - x.bandwidth()) / 2).attr('height', ih).attr('fill', 'transparent')
+    .on('pointerenter pointermove', (ev, r) => {
+      const n = r.released + r.upcoming;
+      tip.style('display', null).selectAll('*').remove();
+      tip.append('b').text(`${lab(r.month)}: ${n} film${n === 1 ? '' : 's'}`);
+      tip.append('div').text(r.titles || 'None listed');
+      const [px, py] = d3.pointer(ev, el);
+      const tw = tip.node().offsetWidth;
+      tip.style('left', Math.max(0, Math.min(px + 12, el.clientWidth - tw)) + 'px').style('top', Math.max(0, py - 10) + 'px');
+    })
+    .on('pointerleave', () => tip.style('display', 'none'));
+}
+
+// My marks (saved in this browser only)
+const MARKS_KEY = 'horrorWatchMarks';
+let marks = {};
+try { marks = JSON.parse(localStorage.getItem(MARKS_KEY) || '{}') || {}; } catch (e) { marks = {}; }
+const keyOf = (f) => (f.title || '').trim().toLowerCase();
+const markOf = (f) => marks[keyOf(f)] || {};
+function saveMarks() { try { localStorage.setItem(MARKS_KEY, JSON.stringify(marks)); } catch (e) {} }
+function toggle(f, which) {
+  const k = keyOf(f);
+  const m = Object.assign({}, marks[k]);
+  m[which] = !m[which];
+  if (which === 'seen' && m.seen) m.want = false;
+  if (!m.want && !m.seen) delete marks[k]; else marks[k] = m;
+  saveMarks();
+  drawTables();
+}
+let mineFilter = 'all';
+const passesMine = (f) => {
+  const m = markOf(f);
+  return mineFilter === 'all' || (mineFilter === 'want' && m.want) || (mineFilter === 'seen' && m.seen) || (mineFilter === 'unseen' && !m.seen);
+};
+function mineTd(tr, f, kinds) {
+  const m = markOf(f);
+  const c = document.createElement('td'); c.className = 'hm-mine';
+  const mk = (which, sym, label) => {
+    const b = document.createElement('button');
+    b.className = 'hm-mk ' + which + (m[which] ? ' on' : '');
+    b.textContent = m[which] && which === 'want' ? '\u2605' : sym;
+    b.title = label; b.setAttribute('aria-label', label + ': ' + f.title); b.setAttribute('aria-pressed', !!m[which]);
+    b.addEventListener('click', () => toggle(f, which));
+    c.append(b);
+  };
+  if (kinds.includes('want')) mk('want', '\u2606', 'Want to see');
+  if (kinds.includes('seen')) mk('seen', '\u2713', 'Seen it');
+  tr.append(c);
+  tr.classList.toggle('is-want', !!m.want);
+  tr.classList.toggle('is-seen', !!m.seen);
+}
+
+// Tables
+function td(tr, cls, text) { const c = document.createElement('td'); if (cls) c.className = cls; c.textContent = text || ''; tr.append(c); }
+function srcTd(tr, url) {
+  const c = document.createElement('td');
+  if (/^https?:\/\//.test(url || '')) { const a = document.createElement('a'); a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = new URL(url).hostname.replace(/^www\./, ''); c.append(a); }
+  tr.append(c);
+}
+function fill(id, cols, want, sorter, build, kinds) {
+  const tb = document.getElementById(id);
+  tb.replaceChildren();
+  const list = FILMS.filter((f) => status(f) === want && matches(f) && passesMine(f)).sort(sorter);
+  if (!list.length) { const tr = document.createElement('tr'); const c = document.createElement('td'); c.colSpan = cols; c.className = 'hm-empty'; c.textContent = (query || mineFilter !== 'all') ? 'No films match these filters.' : 'Nothing here yet.'; tr.append(c); tb.append(tr); return; }
+  list.forEach((f) => { const tr = document.createElement('tr'); if (kinds) mineTd(tr, f, kinds); build(tr, f); tb.append(tr); });
+}
+function drawTally() {
+  const vals = Object.values(marks);
+  const w = vals.filter((m) => m.want).length, s = vals.filter((m) => m.seen).length;
+  const el = document.getElementById('my-tally');
+  if (w || s) el.textContent = `Your list: ${w} want to see, ${s} seen. Saved in this browser.`;
+  document.getElementById('c-seen').textContent = FILMS.filter((f) => status(f) === 'released' && markOf(f).seen).length;
+}
+function drawTables() {
+  drawTally();
+  fill('rows-up', 7, 'upcoming', (a, b) => a.date.localeCompare(b.date), (tr, f) => {
+    const days = Math.round((ts(f.date) - today) / DAY);
+    td(tr, 'hm-d', fdate(f.date)); td(tr, 'hm-cd', days === 1 ? 'tomorrow' : `in ${d3.format(',')(days)} days`);
+    td(tr, 'hm-t', f.title); td(tr, 'hm-m', f.platform); td(tr, 'hm-m', f.director); srcTd(tr, f.source);
+  }, ['want']);
+  fill('rows-ann', 5, 'announced', (a, b) => (a.when === 'TBA') - (b.when === 'TBA') || a.title.localeCompare(b.title), (tr, f) => {
+    td(tr, 'hm-d', f.when); td(tr, 'hm-t', f.title); td(tr, 'hm-m', f.platform); td(tr, 'hm-m', f.director); srcTd(tr, f.source);
+  });
+  fill('rows-rel', 6, 'released', (a, b) => b.date.localeCompare(a.date), (tr, f) => {
+    td(tr, 'hm-d', fdate(f.date)); td(tr, 'hm-t', f.title); td(tr, 'hm-m', f.platform); td(tr, 'hm-m', f.director); srcTd(tr, f.source);
+  }, ['want', 'seen']);
+}
+
+// Tabs and search
+const tabs = [...document.querySelectorAll('.hm-tab')], secs = [...document.querySelectorAll('.hm-sec')];
+function show(id) {
+  if (!secs.some((s) => s.id === id)) return;
+  secs.forEach((s) => { s.hidden = s.id !== id; });
+  tabs.forEach((b) => { const on = b.dataset.tab === id; b.classList.toggle('is-on', on); b.setAttribute('aria-selected', on); });
+  document.getElementById('released-tiles').hidden = id !== 'released';
+  const sel = document.getElementById('mine-filter');
+  sel.hidden = id === 'announced';
+  for (const o of sel.options) o.hidden = id === 'coming-up' && (o.value === 'seen' || o.value === 'unseen');
+  if ((id === 'announced' && mineFilter !== 'all') || (id === 'coming-up' && (mineFilter === 'seen' || mineFilter === 'unseen'))) {
+    sel.value = 'all'; mineFilter = 'all'; drawTables();
+  }
+}
+tabs.forEach((b) => b.addEventListener('click', () => { show(b.dataset.tab); history.replaceState(null, '', '#' + b.dataset.tab); }));
+show(location.hash ? location.hash.slice(1) : 'coming-up');
+document.getElementById('mine-filter').addEventListener('change', (e) => { mineFilter = e.target.value; drawTables(); });
+document.getElementById('search').addEventListener('input', (e) => { query = e.target.value.trim().toLowerCase(); drawTables(); });
+
+drawChart(); drawTables();
+let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(drawChart, 150); });
+
+}
+
+fetch('films.json', { cache: 'no-store' })
+  .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then((d) => {
+    const when = d.generated_at ? new Date(d.generated_at) : null;
+    document.getElementById('updated').textContent = when ? when.toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' }) : 'unknown';
+    document.getElementById('source-line').textContent = d.data_source === 'TMDB' ? 'Release data from TMDB, refreshed daily.' : 'Starter list compiled by hand; it will switch to TMDB data after the first refresh.';
+    render(d.films || []);
+  })
+  .catch(() => {
+    document.getElementById('source-line').textContent = 'Could not load films.json.';
+  });
+</script>
+</body>
+</html>
