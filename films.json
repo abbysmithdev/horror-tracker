@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T17:50:31Z",
+ "generated_at": "2026-12-26T16:53:03Z",
  "data_source": "TMDB",
  "films": [
   {
@@ -57,13 +57,13 @@
    "source": "https://www.themoviedb.org/movie/1083381"
   },
   {
-   "title": "Hansel & Gretel's Halloween",
-   "date": "2026-08-01",
+   "title": "Insidious: Out of the Further",
+   "date": "2026-08-21",
    "when": "",
-   "platform": "Digital (Devilworks)",
-   "director": "Marcus Mallard & Logan Walcher",
-   "note": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation...",
-   "source": "https://www.themoviedb.org/movie/1741617"
+   "platform": "Theaters (Screen Gems)",
+   "director": "Jacob Chase",
+   "note": "Evil found a way out.",
+   "source": "https://www.themoviedb.org/movie/1291595"
   },
   {
    "title": "Other Mommy",
@@ -75,13 +75,13 @@
    "source": "https://www.themoviedb.org/movie/1400837"
   },
   {
-   "title": "Insidious: Out of the Further",
-   "date": "2026-08-21",
+   "title": "Hansel & Gretel's Halloween",
+   "date": "2026-08-01",
    "when": "",
-   "platform": "Theaters (Screen Gems)",
-   "director": "Jacob Chase",
-   "note": "Evil found a way out.",
-   "source": "https://www.themoviedb.org/movie/1291595"
+   "platform": "Digital (Devilworks)",
+   "director": "Marcus Mallard & Logan Walcher",
+   "note": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation...",
+   "source": "https://www.themoviedb.org/movie/1741617"
   },
   {
    "title": "Whalefall",
@@ -111,15 +111,6 @@
    "source": "https://www.themoviedb.org/movie/1233413"
   },
   {
-   "title": "Gremlins: The Rough Cut",
-   "date": "1984-06-08",
-   "when": "",
-   "platform": "Theaters (Warner Bros. Pictures)",
-   "director": "Joe Dante",
-   "note": "Long Rumored. Thought Lost. Nearly Three Hours.",
-   "source": "https://www.themoviedb.org/movie/1885310"
-  },
-  {
    "title": "Victorian Psycho",
    "date": "2026-11-13",
    "when": "",
@@ -127,15 +118,6 @@
    "director": "Zachary Wigon",
    "note": "You shan't forget her.",
    "source": "https://www.themoviedb.org/movie/1379486"
-  },
-  {
-   "title": "The Substance",
-   "date": "2024-09-20",
-   "when": "",
-   "platform": "Theaters (Working Title)",
-   "director": "Coralie Fargeat",
-   "note": "Have you ever dreamt of a better version of yourself?",
-   "source": "https://www.themoviedb.org/movie/933260"
   },
   {
    "title": "Train to Busan",
@@ -156,6 +138,15 @@
    "source": "https://www.themoviedb.org/movie/426063"
   },
   {
+   "title": "The Substance",
+   "date": "2024-09-20",
+   "when": "",
+   "platform": "Theaters (Working Title)",
+   "director": "Coralie Fargeat",
+   "note": "Have you ever dreamt of a better version of yourself?",
+   "source": "https://www.themoviedb.org/movie/933260"
+  },
+  {
    "title": "Evil Dead Burn",
    "date": "2026-07-10",
    "when": "",
@@ -174,15 +165,6 @@
    "source": "https://www.themoviedb.org/movie/1375646"
   },
   {
-   "title": "Beware Boiúna",
-   "date": "2026-10-02",
-   "when": "",
-   "platform": "Theaters (Constantin Film)",
-   "director": "Mike P. Nelson",
-   "note": "Witness terror on a gigantic scale.",
-   "source": "https://www.themoviedb.org/movie/1244523"
-  },
-  {
    "title": "Buddy",
    "date": "2026-08-28",
    "when": "",
@@ -192,13 +174,13 @@
    "source": "https://www.themoviedb.org/movie/1514026"
   },
   {
-   "title": "Alien: Romulus",
-   "date": "2024-08-16",
+   "title": "Beware Boiúna",
+   "date": "2026-10-02",
    "when": "",
-   "platform": "Theaters (20th Century Studios)",
-   "director": "Fede Álvarez",
-   "note": "In space, no one can hear you.",
-   "source": "https://www.themoviedb.org/movie/945961"
+   "platform": "Theaters (Constantin Film)",
+   "director": "Mike P. Nelson",
+   "note": "Witness terror on a gigantic scale.",
+   "source": "https://www.themoviedb.org/movie/1244523"
   },
   {
    "title": "28 Years Later: The Bone Temple",
@@ -228,13 +210,22 @@
    "source": "https://www.themoviedb.org/movie/1198994"
   },
   {
-   "title": "Scream 7",
-   "date": "2026-02-27",
+   "title": "Neon Genesis Evangelion: The End of Evangelion",
+   "date": "2019-06-21",
    "when": "",
-   "platform": "Theaters (Paramount Pictures)",
-   "director": "Kevin Williamson",
-   "note": "Burn it all down.",
-   "source": "https://www.themoviedb.org/movie/1159559"
+   "platform": "Digital (GAINAX)",
+   "director": "Kazuya Tsurumaki & Hideaki Anno",
+   "note": "The fate of destruction is also the joy of rebirth.",
+   "source": "https://www.themoviedb.org/movie/18491"
+  },
+  {
+   "title": "Alien: Romulus",
+   "date": "2024-08-16",
+   "when": "",
+   "platform": "Theaters (20th Century Studios)",
+   "director": "Fede Álvarez",
+   "note": "In space, no one can hear you.",
+   "source": "https://www.themoviedb.org/movie/945961"
   },
   {
    "title": "Teenage Sex and Death at Camp Miasma",
@@ -246,6 +237,15 @@
    "source": "https://www.themoviedb.org/movie/1240889"
   },
   {
+   "title": "Scream 7",
+   "date": "2026-02-27",
+   "when": "",
+   "platform": "Theaters (Paramount Pictures)",
+   "director": "Kevin Williamson",
+   "note": "Burn it all down.",
+   "source": "https://www.themoviedb.org/movie/1159559"
+  },
+  {
    "title": "Apocalypse Z: New World",
    "date": "2026-10-30",
    "when": "",
@@ -253,42 +253,6 @@
    "director": "Carles Torrens",
    "note": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the...",
    "source": "https://www.themoviedb.org/movie/1507696"
-  },
-  {
-   "title": "A Story of Derry",
-   "date": "2026-10-31",
-   "when": "",
-   "platform": "Digital (Rideback)",
-   "director": "Tazbah Chavez",
-   "note": "Hundreds of years before Pennywise, three youngsters venture into the Western Wood...where they encounter a terrifying ancient spirit.",
-   "source": "https://www.themoviedb.org/movie/1813355"
-  },
-  {
-   "title": "Companion",
-   "date": "2025-01-31",
-   "when": "",
-   "platform": "Theaters (BoulderLight Pictures)",
-   "director": "Drew Hancock",
-   "note": "Find someone made just for you.",
-   "source": "https://www.themoviedb.org/movie/1084199"
-  },
-  {
-   "title": "Nope",
-   "date": "2022-07-22",
-   "when": "",
-   "platform": "Theaters (Universal Pictures)",
-   "director": "Jordan Peele",
-   "note": "What’s a bad miracle?",
-   "source": "https://www.themoviedb.org/movie/762504"
-  },
-  {
-   "title": "Ready or Not: Here I Come",
-   "date": "2026-03-20",
-   "when": "",
-   "platform": "Theaters (Searchlight Pictures)",
-   "director": "Matt Bettinelli-Olpin & Tyler Gillett",
-   "note": "Double or nothing.",
-   "source": "https://www.themoviedb.org/movie/1266127"
   },
   {
    "title": "Lee Cronin's The Mummy",
@@ -300,6 +264,15 @@
    "source": "https://www.themoviedb.org/movie/1304313"
   },
   {
+   "title": "Nope",
+   "date": "2022-07-22",
+   "when": "",
+   "platform": "Theaters (Universal Pictures)",
+   "director": "Jordan Peele",
+   "note": "What’s a bad miracle?",
+   "source": "https://www.themoviedb.org/movie/762504"
+  },
+  {
    "title": "Onslaught",
    "date": "2026-09-04",
    "when": "",
@@ -307,6 +280,33 @@
    "director": "Adam Wingard",
    "note": "They unleashed their deadliest weapon on us.",
    "source": "https://www.themoviedb.org/movie/1284046"
+  },
+  {
+   "title": "Ready or Not: Here I Come",
+   "date": "2026-03-20",
+   "when": "",
+   "platform": "Theaters (Searchlight Pictures)",
+   "director": "Matt Bettinelli-Olpin & Tyler Gillett",
+   "note": "Double or nothing.",
+   "source": "https://www.themoviedb.org/movie/1266127"
+  },
+  {
+   "title": "Companion",
+   "date": "2025-01-31",
+   "when": "",
+   "platform": "Theaters (BoulderLight Pictures)",
+   "director": "Drew Hancock",
+   "note": "Find someone made just for you.",
+   "source": "https://www.themoviedb.org/movie/1084199"
+  },
+  {
+   "title": "A Story of Derry",
+   "date": "2026-10-31",
+   "when": "",
+   "platform": "Digital (Rideback)",
+   "director": "Tazbah Chavez",
+   "note": "Hundreds of years before Pennywise, three youngsters venture into the Western Wood...where they encounter a terrifying ancient spirit.",
+   "source": "https://www.themoviedb.org/movie/1813355"
   },
   {
    "title": "The Death of Robin Hood",
@@ -318,15 +318,6 @@
    "source": "https://www.themoviedb.org/movie/1284465"
   },
   {
-   "title": "The Long Walk",
-   "date": "2025-09-12",
-   "when": "",
-   "platform": "Theaters (Lionsgate)",
-   "director": "Francis Lawrence",
-   "note": "The task is simple: walk or die.",
-   "source": "https://www.themoviedb.org/movie/604079"
-  },
-  {
    "title": "The Host",
    "date": "2007-03-09",
    "when": "",
@@ -336,24 +327,6 @@
    "source": "https://www.themoviedb.org/movie/1255"
   },
   {
-   "title": "The Last House",
-   "date": "2026-08-07",
-   "when": "",
-   "platform": "Digital (Chernin Entertainment)",
-   "director": "Louis Leterrier",
-   "note": "How long can you survive?",
-   "source": "https://www.themoviedb.org/movie/1284041"
-  },
-  {
-   "title": "Hokum",
-   "date": "2026-05-01",
-   "when": "",
-   "platform": "Theaters (Spooky Pictures)",
-   "director": "Damian McCarthy",
-   "note": "We've been expecting you.",
-   "source": "https://www.themoviedb.org/movie/1430077"
-  },
-  {
    "title": "Alien³",
    "date": "1992-05-22",
    "when": "",
@@ -361,6 +334,15 @@
    "director": "David Fincher",
    "note": "3 times the suspense. 3 times the danger. 3 times the terror",
    "source": "https://www.themoviedb.org/movie/8077"
+  },
+  {
+   "title": "The Long Walk",
+   "date": "2025-09-12",
+   "when": "",
+   "platform": "Theaters (Lionsgate)",
+   "director": "Francis Lawrence",
+   "note": "The task is simple: walk or die.",
+   "source": "https://www.themoviedb.org/movie/604079"
   },
   {
    "title": "Dracula",
@@ -379,6 +361,24 @@
    "director": "Genki Kawamura",
    "note": "Turn back.",
    "source": "https://www.themoviedb.org/movie/1408208"
+  },
+  {
+   "title": "Hokum",
+   "date": "2026-05-01",
+   "when": "",
+   "platform": "Theaters (Spooky Pictures)",
+   "director": "Damian McCarthy",
+   "note": "We've been expecting you.",
+   "source": "https://www.themoviedb.org/movie/1430077"
+  },
+  {
+   "title": "The Last House",
+   "date": "2026-08-07",
+   "when": "",
+   "platform": "Digital (Chernin Entertainment)",
+   "director": "Louis Leterrier",
+   "note": "How long can you survive?",
+   "source": "https://www.themoviedb.org/movie/1284041"
   },
   {
    "title": "Longlegs",
@@ -408,6 +408,15 @@
    "source": "https://www.themoviedb.org/movie/1228246"
   },
   {
+   "title": "Together",
+   "date": "2025-07-30",
+   "when": "",
+   "platform": "Theaters (Picturestart)",
+   "director": "Michael Shanks",
+   "note": "Join us.",
+   "source": "https://www.themoviedb.org/movie/1242011"
+  },
+  {
    "title": "Ice Cream Man",
    "date": "2026-08-03",
    "when": "",
@@ -415,15 +424,6 @@
    "director": "Eli Roth",
    "note": "We all scream.",
    "source": "https://www.themoviedb.org/movie/1477712"
-  },
-  {
-   "title": "Friday the 13th",
-   "date": "1980-05-09",
-   "when": "",
-   "platform": "Theaters (Sean S. Cunningham Films)",
-   "director": "Sean S. Cunningham",
-   "note": "They were warned...They are doomed...And on Friday the 13th, nothing will save them.",
-   "source": "https://www.themoviedb.org/movie/4488"
   },
   {
    "title": "Thanksgiving",
@@ -435,15 +435,6 @@
    "source": "https://www.themoviedb.org/movie/1071215"
   },
   {
-   "title": "Smile 2",
-   "date": "2024-10-18",
-   "when": "",
-   "platform": "Theaters (Paramount Pictures)",
-   "director": "Parker Finn",
-   "note": "It's the last thing you'll see.",
-   "source": "https://www.themoviedb.org/movie/1100782"
-  },
-  {
    "title": "Leviticus",
    "date": "2026-06-19",
    "when": "",
@@ -453,22 +444,40 @@
    "source": "https://www.themoviedb.org/movie/1564614"
   },
   {
-   "title": "Nayyi Navelli",
-   "date": "2026-10-16",
+   "title": "They Will Kill You",
+   "date": "2026-03-27",
    "when": "",
-   "platform": "Limited theaters (Colour Yellow Productions)",
-   "director": "Balaji Mohan",
-   "note": "Bhabhi Daayan Hai!",
-   "source": "https://www.themoviedb.org/movie/1654581"
+   "platform": "Theaters (Nocturna)",
+   "director": "Kirill Sokolov",
+   "note": "Let them try.",
+   "source": "https://www.themoviedb.org/movie/1292695"
   },
   {
-   "title": "The Devils",
-   "date": "1971-07-16",
+   "title": "Crawlers",
+   "date": "2026-10-16",
    "when": "",
-   "platform": "Theaters (Russo Productions)",
-   "director": "Ken Russell",
-   "note": "Hell will hold no surprises for them...",
-   "source": "https://www.themoviedb.org/movie/31767"
+   "platform": "Theaters (Badlands)",
+   "director": "Ángel Gómez Hernández",
+   "note": "Skin will crawl.",
+   "source": "https://www.themoviedb.org/movie/1376400"
+  },
+  {
+   "title": "Smile 2",
+   "date": "2024-10-18",
+   "when": "",
+   "platform": "Theaters (Paramount Pictures)",
+   "director": "Parker Finn",
+   "note": "It's the last thing you'll see.",
+   "source": "https://www.themoviedb.org/movie/1100782"
+  },
+  {
+   "title": "Friday the 13th",
+   "date": "1980-05-09",
+   "when": "",
+   "platform": "Theaters (Sean S. Cunningham Films)",
+   "director": "Sean S. Cunningham",
+   "note": "They were warned...They are doomed...And on Friday the 13th, nothing will save them.",
+   "source": "https://www.themoviedb.org/movie/4488"
   },
   {
    "title": "The Cycle",
@@ -478,15 +487,6 @@
    "director": "Jordan Downey",
    "note": "You can't bury the past forever.",
    "source": "https://www.themoviedb.org/movie/1290418"
-  },
-  {
-   "title": "They Will Kill You",
-   "date": "2026-03-27",
-   "when": "",
-   "platform": "Theaters (Nocturna)",
-   "director": "Kirill Sokolov",
-   "note": "Let them try.",
-   "source": "https://www.themoviedb.org/movie/1292695"
   },
   {
    "title": "Soulm8te",
@@ -507,24 +507,6 @@
    "source": "https://www.themoviedb.org/movie/1742458"
   },
   {
-   "title": "Evil Dead II",
-   "date": "1987-03-13",
-   "when": "",
-   "platform": "Theaters (Rosebud Releasing Corporation)",
-   "director": "Sam Raimi",
-   "note": "Kiss your nerves goodbye!",
-   "source": "https://www.themoviedb.org/movie/765"
-  },
-  {
-   "title": "Anaconda",
-   "date": "2025-12-25",
-   "when": "",
-   "platform": "Theaters (Fully Formed Entertainment)",
-   "director": "Tom Gormican",
-   "note": "A comedy so big it'll leave you breathless.",
-   "source": "https://www.themoviedb.org/movie/1234731"
-  },
-  {
    "title": "Ghost In The Cell",
    "date": "2026-10-02",
    "when": "",
@@ -532,132 +514,6 @@
    "director": "Joko Anwar",
    "note": "A bloody good time.",
    "source": "https://www.themoviedb.org/movie/1393326"
-  },
-  {
-   "title": "Return to Silent Hill",
-   "date": "2026-01-23",
-   "when": "",
-   "platform": "Theaters (Konami)",
-   "director": "Christophe Gans",
-   "note": "Guilt is a place you can never leave.",
-   "source": "https://www.themoviedb.org/movie/680493"
-  },
-  {
-   "title": "The Black Phone",
-   "date": "2022-06-24",
-   "when": "",
-   "platform": "Theaters (Blumhouse Productions)",
-   "director": "Scott Derrickson",
-   "note": "Never talk to strangers.",
-   "source": "https://www.themoviedb.org/movie/756999"
-  },
-  {
-   "title": "Her Private Hell",
-   "date": "2026-07-24",
-   "when": "",
-   "platform": "Theaters (NEON)",
-   "director": "Nicolas Winding Refn",
-   "note": "Revenge wears leather.",
-   "source": "https://www.themoviedb.org/movie/1469342"
-  },
-  {
-   "title": "Pinocchio: Unstrung",
-   "date": "2026-07-24",
-   "when": "",
-   "platform": "Limited theaters (Jagged Edge Productions)",
-   "director": "Rhys Frake-Waterfield",
-   "note": "He has no strings to hold him back now.",
-   "source": "https://www.themoviedb.org/movie/1232569"
-  },
-  {
-   "title": "Iron Lung",
-   "date": "2026-01-30",
-   "when": "",
-   "platform": "Theaters (Markiplier Studios)",
-   "director": "Mark Fischbach",
-   "note": "This is not an expedition. It's an execution.",
-   "source": "https://www.themoviedb.org/movie/1116201"
-  },
-  {
-   "title": "Black Phone 2",
-   "date": "2025-10-17",
-   "when": "",
-   "platform": "Theaters (Blumhouse Productions)",
-   "director": "Scott Derrickson",
-   "note": "Dead is just a word.",
-   "source": "https://www.themoviedb.org/movie/1197137"
-  },
-  {
-   "title": "Wolf Man",
-   "date": "2025-01-17",
-   "when": "",
-   "platform": "Theaters (Universal Pictures)",
-   "director": "Leigh Whannell",
-   "note": "Protect your own.",
-   "source": "https://www.themoviedb.org/movie/710295"
-  },
-  {
-   "title": "Good Boy",
-   "date": "2026-03-06",
-   "when": "",
-   "platform": "Digital (Recorded Picture Company)",
-   "director": "Jan Komasa",
-   "note": "Some people only learn the hard way.",
-   "source": "https://www.themoviedb.org/movie/1381027"
-  },
-  {
-   "title": "Crawlers",
-   "date": "2026-10-16",
-   "when": "",
-   "platform": "Theaters (Badlands)",
-   "director": "Ángel Gómez Hernández",
-   "note": "Skin will crawl.",
-   "source": "https://www.themoviedb.org/movie/1376400"
-  },
-  {
-   "title": "Passenger",
-   "date": "2026-05-22",
-   "when": "",
-   "platform": "Theaters (18Hz Productions)",
-   "director": "André Øvredal",
-   "note": "130 million people take road trips every year. 15,400 of them are never seen again.",
-   "source": "https://www.themoviedb.org/movie/1368314"
-  },
-  {
-   "title": "The Last Temptation of Becky",
-   "date": "2026-11-04",
-   "when": "",
-   "platform": "Limited theaters (Northern Ireland Screen)",
-   "director": "Jenn Wexler",
-   "note": "Now working as a field agent for the CIA, Becky is sent undercover to Poland to infiltrate a family of innkeepers running a tourist...",
-   "source": "https://www.themoviedb.org/movie/1642568"
-  },
-  {
-   "title": "Black Box",
-   "date": "2026-07-07",
-   "when": "",
-   "platform": "Digital (Capstone Studios)",
-   "director": "Steven Quale",
-   "note": "What happened to Flight 298?",
-   "source": "https://www.themoviedb.org/movie/1321008"
-  },
-  {
-   "title": "Together",
-   "date": "2025-07-30",
-   "when": "",
-   "platform": "Theaters (Picturestart)",
-   "director": "Michael Shanks",
-   "note": "Join us.",
-   "source": "https://www.themoviedb.org/movie/1242011"
-  },
-  {
-   "title": "Unholy Night",
-   "date": "2026-12-04",
-   "when": "",
-   "platform": "Digital (Club Red Productions)",
-   "director": "Michael Gabriele",
-   "note": "Nonna's coming to town.",
-   "source": "https://www.themoviedb.org/movie/1629109"
   },
   {
    "title": "Forbidden Fruits",
@@ -669,94 +525,130 @@
    "source": "https://www.themoviedb.org/movie/1450527"
   },
   {
-   "title": "MaXXXine",
-   "date": "2024-07-05",
+   "title": "Her Private Hell",
+   "date": "2026-07-24",
    "when": "",
-   "platform": "Theaters (A24)",
-   "director": "Ti West",
-   "note": "Hollywood is a killer.",
-   "source": "https://www.themoviedb.org/movie/1023922"
+   "platform": "Theaters (NEON)",
+   "director": "Nicolas Winding Refn",
+   "note": "Revenge wears leather.",
+   "source": "https://www.themoviedb.org/movie/1469342"
   },
   {
-   "title": "Never After Dark",
-   "date": "2026-09-25",
+   "title": "Evil Dead II",
+   "date": "1987-03-13",
    "when": "",
-   "platform": "Limited theaters (SIGNAL181)",
-   "director": "Dave Boyle",
-   "note": "A traveling psychic who helps lost souls cross over encounters a powerful entity at a remote house. While investigating its origins, she...",
-   "source": "https://www.themoviedb.org/movie/1629051"
+   "platform": "Theaters (Rosebud Releasing Corporation)",
+   "director": "Sam Raimi",
+   "note": "Kiss your nerves goodbye!",
+   "source": "https://www.themoviedb.org/movie/765"
   },
   {
-   "title": "Pretty Lethal",
-   "date": "2026-03-25",
-   "when": "",
-   "platform": "Digital (87North Productions)",
-   "director": "Vicky Jewson",
-   "note": "Blood, sweat and tutus.",
-   "source": "https://www.themoviedb.org/movie/1084187"
-  },
-  {
-   "title": "Cold Storage",
-   "date": "2026-02-13",
-   "when": "",
-   "platform": "Theaters (Pariah)",
-   "director": "Jonny Campbell",
-   "note": "If it spreads, you're dead.",
-   "source": "https://www.themoviedb.org/movie/696393"
-  },
-  {
-   "title": "undertone",
-   "date": "2026-03-13",
-   "when": "",
-   "platform": "Theaters (Black Fawn Films)",
-   "director": "Ian Tuason",
-   "note": "It wants to be heard.",
-   "source": "https://www.themoviedb.org/movie/1480387"
-  },
-  {
-   "title": "You Can't Leave",
+   "title": "Nayyi Navelli",
    "date": "2026-10-16",
    "when": "",
-   "platform": "Theaters (Guilder Cinema Group)",
-   "director": "Scott Windhauser",
-   "note": "Searching for a missing friend, a group enters a dark forest and discovers an abandoned cabin concealing an ancient evil. As night...",
-   "source": "https://www.themoviedb.org/movie/1760638"
+   "platform": "Limited theaters (Colour Yellow Productions)",
+   "director": "Balaji Mohan",
+   "note": "Bhabhi Daayan Hai!",
+   "source": "https://www.themoviedb.org/movie/1654581"
   },
   {
-   "title": "The Pope's Exorcist",
-   "date": "2023-04-14",
+   "title": "Unholy Night",
+   "date": "2026-12-04",
    "when": "",
-   "platform": "Theaters (Screen Gems)",
-   "director": "Julius Avery",
-   "note": "Inspired by the actual files of Father Gabriele Amorth, Chief Exorcist of the Vatican.",
-   "source": "https://www.themoviedb.org/movie/758323"
+   "platform": "Digital (Club Red Productions)",
+   "director": "Michael Gabriele",
+   "note": "Nonna's coming to town.",
+   "source": "https://www.themoviedb.org/movie/1629109"
   },
   {
-   "title": "Lockbox",
-   "date": "2026-07-03",
+   "title": "The Devils",
+   "date": "1971-07-16",
+   "when": "",
+   "platform": "Theaters (Russo Productions)",
+   "director": "Ken Russell",
+   "note": "Hell will hold no surprises for them...",
+   "source": "https://www.themoviedb.org/movie/31767"
+  },
+  {
+   "title": "Passenger",
+   "date": "2026-05-22",
+   "when": "",
+   "platform": "Theaters (18Hz Productions)",
+   "director": "André Øvredal",
+   "note": "130 million people take road trips every year. 15,400 of them are never seen again.",
+   "source": "https://www.themoviedb.org/movie/1368314"
+  },
+  {
+   "title": "Pinocchio: Unstrung",
+   "date": "2026-07-24",
+   "when": "",
+   "platform": "Limited theaters (Jagged Edge Productions)",
+   "director": "Rhys Frake-Waterfield",
+   "note": "He has no strings to hold him back now.",
+   "source": "https://www.themoviedb.org/movie/1232569"
+  },
+  {
+   "title": "Anaconda",
+   "date": "2025-12-25",
+   "when": "",
+   "platform": "Theaters (Fully Formed Entertainment)",
+   "director": "Tom Gormican",
+   "note": "A comedy so big it'll leave you breathless.",
+   "source": "https://www.themoviedb.org/movie/1234731"
+  },
+  {
+   "title": "Black Box",
+   "date": "2026-07-07",
    "when": "",
    "platform": "Digital (Capstone Studios)",
-   "director": "Daniel Stamm",
-   "note": "A woman puts her life on the line to protect her troubled and enigmatic cousin, who has been targeted and hunted by a powerful...",
-   "source": "https://www.themoviedb.org/movie/1500890"
+   "director": "Steven Quale",
+   "note": "What happened to Flight 298?",
+   "source": "https://www.themoviedb.org/movie/1321008"
   },
   {
-   "title": "Thrash",
-   "date": "2026-04-10",
+   "title": "Black Phone 2",
+   "date": "2025-10-17",
    "when": "",
-   "platform": "Digital (Sony Pictures)",
-   "director": "Tommy Wirkola",
-   "note": "If the flood doesn't kill you...",
-   "source": "https://www.themoviedb.org/movie/1290417"
+   "platform": "Theaters (Blumhouse Productions)",
+   "director": "Scott Derrickson",
+   "note": "Dead is just a word.",
+   "source": "https://www.themoviedb.org/movie/1197137"
   },
   {
-   "title": "Hostel",
-   "date": "2006-01-06",
+   "title": "Return to Silent Hill",
+   "date": "2026-01-23",
    "when": "",
-   "platform": "Theaters (International Production Company)",
-   "director": "Eli Roth",
-   "note": "Welcome to your worst nightmare.",
-   "source": "https://www.themoviedb.org/movie/1690"
+   "platform": "Theaters (Konami)",
+   "director": "Christophe Gans",
+   "note": "Guilt is a place you can never leave.",
+   "source": "https://www.themoviedb.org/movie/680493"
+  },
+  {
+   "title": "Iron Lung",
+   "date": "2026-01-30",
+   "when": "",
+   "platform": "Theaters (Markiplier Studios)",
+   "director": "Mark Fischbach",
+   "note": "This is not an expedition. It's an execution.",
+   "source": "https://www.themoviedb.org/movie/1116201"
+  },
+  {
+   "title": "Wolf Man",
+   "date": "2025-01-17",
+   "when": "",
+   "platform": "Theaters (Universal Pictures)",
+   "director": "Leigh Whannell",
+   "note": "Protect your own.",
+   "source": "https://www.themoviedb.org/movie/710295"
+  },
+  {
+   "title": "The Black Phone",
+   "date": "2022-06-24",
+   "when": "",
+   "platform": "Theaters (Blumhouse Productions)",
+   "director": "Scott Derrickson",
+   "note": "Never talk to strangers.",
+   "source": "https://www.themoviedb.org/movie/756999"
   },
   {
    "title": "The Crow",
@@ -768,13 +660,103 @@
    "source": "https://www.themoviedb.org/movie/957452"
   },
   {
-   "title": "Halloween Ends",
-   "date": "2022-10-14",
+   "title": "Ninja Scroll",
+   "date": "1996-12-06",
    "when": "",
-   "platform": "Digital (Universal Pictures)",
-   "director": "David Gordon Green",
-   "note": "Only one of them will survive.",
-   "source": "https://www.themoviedb.org/movie/616820"
+   "platform": "Theaters (Animate Film)",
+   "director": "Yoshiaki Kawajiri",
+   "note": "Feudal Japan—a time of danger, intrigue and deception . . .",
+   "source": "https://www.themoviedb.org/movie/14282"
+  },
+  {
+   "title": "Cold Storage",
+   "date": "2026-02-13",
+   "when": "",
+   "platform": "Theaters (Pariah)",
+   "director": "Jonny Campbell",
+   "note": "If it spreads, you're dead.",
+   "source": "https://www.themoviedb.org/movie/696393"
+  },
+  {
+   "title": "Pretty Lethal",
+   "date": "2026-03-25",
+   "when": "",
+   "platform": "Digital (87North Productions)",
+   "director": "Vicky Jewson",
+   "note": "Blood, sweat and tutus.",
+   "source": "https://www.themoviedb.org/movie/1084187"
+  },
+  {
+   "title": "You Can't Leave",
+   "date": "2026-10-16",
+   "when": "",
+   "platform": "Theaters (Guilder Cinema Group)",
+   "director": "Scott Windhauser",
+   "note": "Searching for a missing friend, a group enters a dark forest and discovers an abandoned cabin concealing an ancient evil. As night...",
+   "source": "https://www.themoviedb.org/movie/1760638"
+  },
+  {
+   "title": "Thrash",
+   "date": "2026-04-10",
+   "when": "",
+   "platform": "Digital (Sony Pictures)",
+   "director": "Tommy Wirkola",
+   "note": "If the flood doesn't kill you...",
+   "source": "https://www.themoviedb.org/movie/1290417"
+  },
+  {
+   "title": "Cannibal Holocaust",
+   "date": "1985-06-14",
+   "when": "",
+   "platform": "Limited theaters (F.D. Cinematografica)",
+   "director": "Ruggero Deodato",
+   "note": "They eat and they are eaten!",
+   "source": "https://www.themoviedb.org/movie/8689"
+  },
+  {
+   "title": "Good Boy",
+   "date": "2026-03-06",
+   "when": "",
+   "platform": "Digital (Recorded Picture Company)",
+   "director": "Jan Komasa",
+   "note": "Some people only learn the hard way.",
+   "source": "https://www.themoviedb.org/movie/1381027"
+  },
+  {
+   "title": "undertone",
+   "date": "2026-03-13",
+   "when": "",
+   "platform": "Theaters (Black Fawn Films)",
+   "director": "Ian Tuason",
+   "note": "It wants to be heard.",
+   "source": "https://www.themoviedb.org/movie/1480387"
+  },
+  {
+   "title": "Never After Dark",
+   "date": "2026-09-25",
+   "when": "",
+   "platform": "Limited theaters (SIGNAL181)",
+   "director": "Dave Boyle",
+   "note": "A traveling psychic who helps lost souls cross over encounters a powerful entity at a remote house. While investigating its origins, she...",
+   "source": "https://www.themoviedb.org/movie/1629051"
+  },
+  {
+   "title": "The Last Temptation of Becky",
+   "date": "2026-11-04",
+   "when": "",
+   "platform": "Limited theaters (Northern Ireland Screen)",
+   "director": "Jenn Wexler",
+   "note": "Now working as a field agent for the CIA, Becky is sent undercover to Poland to infiltrate a family of innkeepers running a tourist...",
+   "source": "https://www.themoviedb.org/movie/1642568"
+  },
+  {
+   "title": "HIM",
+   "date": "2025-09-19",
+   "when": "",
+   "platform": "Theaters (Monkeypaw Productions)",
+   "director": "Justin Tipping",
+   "note": "Greatness demands sacrifice.",
+   "source": "https://www.themoviedb.org/movie/986097"
   },
   {
    "title": "Whistle",
@@ -786,13 +768,40 @@
    "source": "https://www.themoviedb.org/movie/1193501"
   },
   {
-   "title": "Cannibal Holocaust",
-   "date": "1985-06-14",
+   "title": "The Strangers: Chapter 3",
+   "date": "2026-02-06",
    "when": "",
-   "platform": "Limited theaters (F.D. Cinematografica)",
-   "director": "Ruggero Deodato",
-   "note": "They eat and they are eaten!",
-   "source": "https://www.themoviedb.org/movie/8689"
+   "platform": "Theaters (Lionsgate)",
+   "director": "Renny Harlin",
+   "note": "Embrace your fears.",
+   "source": "https://www.themoviedb.org/movie/1010755"
+  },
+  {
+   "title": "The Last Voyage of the Demeter",
+   "date": "2023-08-11",
+   "when": "",
+   "platform": "Theaters (Phoenix Pictures)",
+   "director": "André Øvredal",
+   "note": "The legend of Dracula is born.",
+   "source": "https://www.themoviedb.org/movie/635910"
+  },
+  {
+   "title": "MaXXXine",
+   "date": "2024-07-05",
+   "when": "",
+   "platform": "Theaters (A24)",
+   "director": "Ti West",
+   "note": "Hollywood is a killer.",
+   "source": "https://www.themoviedb.org/movie/1023922"
+  },
+  {
+   "title": "Hostel",
+   "date": "2006-01-06",
+   "when": "",
+   "platform": "Theaters (International Production Company)",
+   "director": "Eli Roth",
+   "note": "Welcome to your worst nightmare.",
+   "source": "https://www.themoviedb.org/movie/1690"
   },
   {
    "title": "The Canvas",
@@ -822,15 +831,6 @@
    "source": "https://www.themoviedb.org/movie/1127384"
   },
   {
-   "title": "The Last Voyage of the Demeter",
-   "date": "2023-08-11",
-   "when": "",
-   "platform": "Theaters (Phoenix Pictures)",
-   "director": "André Øvredal",
-   "note": "The legend of Dracula is born.",
-   "source": "https://www.themoviedb.org/movie/635910"
-  },
-  {
    "title": "Primate",
    "date": "2026-01-09",
    "when": "",
@@ -838,6 +838,33 @@
    "director": "Johannes Roberts",
    "note": "Something's wrong with Ben.",
    "source": "https://www.themoviedb.org/movie/1315303"
+  },
+  {
+   "title": "Halloween Ends",
+   "date": "2022-10-14",
+   "when": "",
+   "platform": "Digital (Universal Pictures)",
+   "director": "David Gordon Green",
+   "note": "Only one of them will survive.",
+   "source": "https://www.themoviedb.org/movie/616820"
+  },
+  {
+   "title": "The Pope's Exorcist",
+   "date": "2023-04-14",
+   "when": "",
+   "platform": "Theaters (Screen Gems)",
+   "director": "Julius Avery",
+   "note": "Inspired by the actual files of Father Gabriele Amorth, Chief Exorcist of the Vatican.",
+   "source": "https://www.themoviedb.org/movie/758323"
+  },
+  {
+   "title": "Bhooth Bangla",
+   "date": "2026-04-16",
+   "when": "",
+   "platform": "Theaters (Balaji Motion Pictures)",
+   "director": "Priyadarshan",
+   "note": "A man inherits a palace in rural Mangalpur and plans his sister's wedding there, but strange supernatural events and panicked locals...",
+   "source": "https://www.themoviedb.org/movie/1239134"
   },
   {
    "title": "The Devil's Mouth",
@@ -849,58 +876,31 @@
    "source": "https://www.themoviedb.org/movie/1481343"
   },
   {
-   "title": "Renfield",
-   "date": "2023-04-14",
+   "title": "Kwaidan",
+   "date": "1965-07-15",
    "when": "",
-   "platform": "Theaters (Skybound Entertainment)",
-   "director": "Chris McKay",
-   "note": "Sucks to be him.",
-   "source": "https://www.themoviedb.org/movie/649609"
+   "platform": "Theaters (Ninjin Club)",
+   "director": "Masaki Kobayashi",
+   "note": "In the tradition of \"RASHOMON\" and \"GATE OF HELL.\"",
+   "source": "https://www.themoviedb.org/movie/30959"
   },
   {
-   "title": "Ninja Scroll",
-   "date": "1996-12-06",
+   "title": "Lockbox",
+   "date": "2026-07-03",
    "when": "",
-   "platform": "Theaters (Animate Film)",
-   "director": "Yoshiaki Kawajiri",
-   "note": "Feudal Japan—a time of danger, intrigue and deception . . .",
-   "source": "https://www.themoviedb.org/movie/14282"
+   "platform": "Digital (Capstone Studios)",
+   "director": "Daniel Stamm",
+   "note": "A woman puts her life on the line to protect her troubled and enigmatic cousin, who has been targeted and hunted by a powerful...",
+   "source": "https://www.themoviedb.org/movie/1500890"
   },
   {
-   "title": "The Strangers: Chapter 3",
-   "date": "2026-02-06",
+   "title": "Christmas at the Kringles",
+   "date": "2026-10-30",
    "when": "",
-   "platform": "Theaters (Lionsgate)",
-   "director": "Renny Harlin",
-   "note": "Embrace your fears.",
-   "source": "https://www.themoviedb.org/movie/1010755"
-  },
-  {
-   "title": "Beast",
-   "date": "2022-08-19",
-   "when": "",
-   "platform": "Theaters (RVK Studios)",
-   "director": "Baltasar Kormákur",
-   "note": "Fight for family.",
-   "source": "https://www.themoviedb.org/movie/760741"
-  },
-  {
-   "title": "Keeper",
-   "date": "2025-11-14",
-   "when": "",
-   "platform": "Theaters (Oddfellows Entertainment)",
-   "director": "Osgood Perkins",
-   "note": "Why does it always have to end?",
-   "source": "https://www.themoviedb.org/movie/1288072"
-  },
-  {
-   "title": "Seed of Chucky",
-   "date": "2004-11-12",
-   "when": "",
-   "platform": "Theaters (David Kirschner Productions)",
-   "director": "Don Mancini",
-   "note": "Fear the second coming.",
-   "source": "https://www.themoviedb.org/movie/11249"
+   "platform": "Theaters (Stoked Film Group)",
+   "director": "Kevin Lewis",
+   "note": "Tidings of discomfort and joy.",
+   "source": "https://www.themoviedb.org/movie/939541"
   },
   {
    "title": "Anything but Ghosts",
@@ -939,6 +939,15 @@
    "source": "https://www.themoviedb.org/movie/1520592"
   },
   {
+   "title": "In a Violent Nature: Part 2",
+   "date": "2027-02-12",
+   "when": "",
+   "platform": "Theaters (Low Sky Productions)",
+   "director": "Nate Wilson & Chris Nash",
+   "note": "Johnny heads to a summer camp, where he crosses paths with a young, outcast camper who is forced to spend the night with his counselor...",
+   "source": "https://www.themoviedb.org/movie/1321883"
+  },
+  {
    "title": "Winnie-the-Pooh: Blood and Honey - The Lost Years",
    "date": "2027-01-21",
    "when": "",
@@ -948,13 +957,13 @@
    "source": "https://www.themoviedb.org/movie/1268053"
   },
   {
-   "title": "Dawn of Soengsang",
-   "date": "2026-12-31",
+   "title": "Jason",
+   "date": "2027-08-13",
    "when": "",
-   "platform": "No US date yet (13 Studio)",
-   "director": "Taweewat Wantha",
-   "note": "The ultimate squad assembles!",
-   "source": "https://www.themoviedb.org/movie/1419019"
+   "platform": "Theaters (Horror)",
+   "director": "Steve Miner",
+   "note": "Plot TBA. The thirteenth installment in the \"Friday the 13th\" franchise.",
+   "source": "https://www.themoviedb.org/movie/1519647"
   },
   {
    "title": "Play House",
@@ -966,13 +975,22 @@
    "source": "https://www.themoviedb.org/movie/1573054"
   },
   {
-   "title": "In a Violent Nature: Part 2",
-   "date": "2027-02-12",
+   "title": "Dawn of Soengsang",
+   "date": "2026-12-31",
    "when": "",
-   "platform": "Theaters (Low Sky Productions)",
-   "director": "Nate Wilson & Chris Nash",
-   "note": "Johnny heads to a summer camp, where he crosses paths with a young, outcast camper who is forced to spend the night with his counselor...",
-   "source": "https://www.themoviedb.org/movie/1321883"
+   "platform": "No US date yet (13 Studio)",
+   "director": "Taweewat Wantha",
+   "note": "The ultimate squad assembles!",
+   "source": "https://www.themoviedb.org/movie/1419019"
+  },
+  {
+   "title": "Pendulum",
+   "date": "2027-01-01",
+   "when": "",
+   "platform": "Limited theaters (Protozoa Pictures)",
+   "director": "Mark Heyman",
+   "note": "Surrender completely.",
+   "source": "https://www.themoviedb.org/movie/1380163"
   },
   {
    "title": "Beating Heart",
@@ -993,22 +1011,13 @@
    "source": "https://www.themoviedb.org/movie/1439881"
   },
   {
-   "title": "Pendulum",
-   "date": "2027-01-01",
+   "title": "Red Zone: Dead City",
+   "date": "2027-01-14",
    "when": "",
-   "platform": "Limited theaters (Protozoa Pictures)",
-   "director": "Mark Heyman",
-   "note": "Surrender completely.",
-   "source": "https://www.themoviedb.org/movie/1380163"
-  },
-  {
-   "title": "Jason",
-   "date": "2027-08-13",
-   "when": "",
-   "platform": "Theaters (Horror)",
-   "director": "Steve Miner",
-   "note": "Plot TBA. The thirteenth installment in the \"Friday the 13th\" franchise.",
-   "source": "https://www.themoviedb.org/movie/1519647"
+   "platform": "No US date yet (Screenplay Films)",
+   "director": "Sidharta Tata & Fajar Martha Santosa",
+   "note": "Indonesia's Biggest Zombie Outbreak",
+   "source": "https://www.themoviedb.org/movie/1627840"
   },
   {
    "title": "Paranormal Activity",
@@ -1020,13 +1029,13 @@
    "source": "https://www.themoviedb.org/movie/1592452"
   },
   {
-   "title": "Red Zone: Dead City",
-   "date": "2027-01-14",
+   "title": "The Young People",
+   "date": "2027-08-20",
    "when": "",
-   "platform": "No US date yet (Screenplay Films)",
-   "director": "Sidharta Tata & Fajar Martha Santosa",
-   "note": "Indonesia's Biggest Zombie Outbreak",
-   "source": "https://www.themoviedb.org/movie/1627840"
+   "platform": "Theaters (Phobos)",
+   "director": "Osgood Perkins",
+   "note": "The kids are not alright.",
+   "source": "https://www.themoviedb.org/movie/1534061"
   },
   {
    "title": "A Quiet Place Part III",
@@ -1038,13 +1047,13 @@
    "source": "https://www.themoviedb.org/movie/1324923"
   },
   {
-   "title": "The Young People",
-   "date": "2027-08-20",
+   "title": "Parasomnia",
+   "date": "2026-09-04",
    "when": "",
-   "platform": "Theaters (Phobos)",
-   "director": "Osgood Perkins",
-   "note": "The kids are not alright.",
-   "source": "https://www.themoviedb.org/movie/1534061"
+   "platform": "Digital (Lurid Films)",
+   "director": "James Ross II",
+   "note": "Don't fall asleep.",
+   "source": "https://www.themoviedb.org/movie/1512010"
   },
   {
    "title": "The Revenge of La Llorona",
@@ -1056,31 +1065,13 @@
    "source": "https://www.themoviedb.org/movie/1533611"
   },
   {
-   "title": "Vampyr",
-   "date": "2027-02-26",
+   "title": "The Shakes",
+   "date": "2027-01-24",
    "when": "",
-   "platform": "No US date yet (Maipo Film)",
-   "director": "Arild Fröhlich",
-   "note": "A struggling author, obsessed with Edvard Munch, finds himself on the verge of madness when he's dragged into a dangerous murder mystery...",
-   "source": "https://www.themoviedb.org/movie/1570733"
-  },
-  {
-   "title": "The Conjuring: First Communion",
-   "date": "2027-09-10",
-   "when": "",
-   "platform": "Theaters (New Line Cinema)",
-   "director": "Rodrigue Huart",
-   "note": "A prequel in the franchise. Plot TBA.",
-   "source": "https://www.themoviedb.org/movie/1544162"
-  },
-  {
-   "title": "The Third Parent",
-   "date": "2027-01-22",
-   "when": "",
-   "platform": "Theaters (Enfant Terrible Cinema)",
-   "director": "David Michaels",
-   "note": "Rule #2: Don't tell anyone about Tommy.",
-   "source": "https://www.themoviedb.org/movie/1206628"
+   "platform": "No US date yet",
+   "director": "Robyn Adams",
+   "note": "If you'd like to know Sally's secret... prepare to shake hands with death!",
+   "source": "https://www.themoviedb.org/movie/1755669"
   },
   {
    "title": "Rocky Wake",
@@ -1092,31 +1083,13 @@
    "source": "https://www.themoviedb.org/movie/1505506"
   },
   {
-   "title": "The Shakes",
-   "date": "2027-01-24",
+   "title": "The Conjuring: First Communion",
+   "date": "2027-09-10",
    "when": "",
-   "platform": "No US date yet",
-   "director": "Robyn Adams",
-   "note": "If you'd like to know Sally's secret... prepare to shake hands with death!",
-   "source": "https://www.themoviedb.org/movie/1755669"
-  },
-  {
-   "title": "Carnivotter",
-   "date": "2027-03-02",
-   "when": "",
-   "platform": "No US date yet (SRS Cinema)",
-   "director": "Josh Graves",
-   "note": "When a group of old college friends reunite at a remote lakeside cabin, they quickly realize something is wrong—the forest is too quiet,...",
-   "source": "https://www.themoviedb.org/movie/1478348"
-  },
-  {
-   "title": "Satan's Slaves 3: Origin",
-   "date": "2027-03-05",
-   "when": "",
-   "platform": "No US date yet (Rapi Films)",
-   "director": "Joko Anwar",
-   "note": "Some evils are older than fear.",
-   "source": "https://www.themoviedb.org/movie/1280095"
+   "platform": "Theaters (New Line Cinema)",
+   "director": "Rodrigue Huart",
+   "note": "A prequel in the franchise. Plot TBA.",
+   "source": "https://www.themoviedb.org/movie/1544162"
   },
   {
    "title": "Little One",
@@ -1128,112 +1101,13 @@
    "source": "https://www.themoviedb.org/movie/1669921"
   },
   {
-   "title": "Shakti Shalini",
-   "date": "2027-03-05",
+   "title": "Kanchana 4",
+   "date": "2027-04-14",
    "when": "",
-   "platform": "No US date yet (Maddock Films)",
-   "director": "Aditya Sarpotdar",
+   "platform": "No US date yet (Goldmines Telefilms)",
+   "director": "Raghava Lawrence",
    "note": "",
-   "source": "https://www.themoviedb.org/movie/1411089"
-  },
-  {
-   "title": "STAN",
-   "date": "2027-01-17",
-   "when": "",
-   "platform": "No US date yet (Rowdy House)",
-   "director": "Lauren Dunitz",
-   "note": "Be careful who you STAN.",
-   "source": "https://www.themoviedb.org/movie/1664981"
-  },
-  {
-   "title": "Parasomnia",
-   "date": "2026-09-04",
-   "when": "",
-   "platform": "Digital (Lurid Films)",
-   "director": "James Ross II",
-   "note": "Don't fall asleep.",
-   "source": "https://www.themoviedb.org/movie/1512010"
-  },
-  {
-   "title": "Sleepover",
-   "date": "2027-10-08",
-   "when": "",
-   "platform": "Theaters (Universal Pictures)",
-   "director": "Jacob Chase",
-   "note": "Billed as the \"quintessential sleepover nightmare\". Plot TBA.",
-   "source": "https://www.themoviedb.org/movie/1755624"
-  },
-  {
-   "title": "Gremlins 3",
-   "date": "2028-10-06",
-   "when": "",
-   "platform": "Theaters (Amblin Entertainment)",
-   "director": "Chris Columbus",
-   "note": "The third installment in the franchise. Plot TBA.",
-   "source": "https://www.themoviedb.org/movie/1423577"
-  },
-  {
-   "title": "Holy Father",
-   "date": "2027-01-16",
-   "when": "",
-   "platform": "Theaters",
-   "director": "Shravan Tiwari",
-   "note": "Father Isaac Wales, a seasoned exorcist, battles an ancient demon possessing Father Michael while investigating ritualistic murders....",
-   "source": "https://www.themoviedb.org/movie/1544948"
-  },
-  {
-   "title": "Buried Secrets",
-   "date": "2027-02-09",
-   "when": "",
-   "platform": "No US date yet (Full Moon Features)",
-   "director": "Brooks Davis",
-   "note": "Some secrets should stay burried",
-   "source": "https://www.themoviedb.org/movie/1644213"
-  },
-  {
-   "title": "Blair Witch Project",
-   "date": "2027-09-24",
-   "when": "",
-   "platform": "Theaters (Lionsgate)",
-   "director": "Dylan Clark",
-   "note": "A grieving family travels to the Black Hills Forest, where an attempt to say goodbye to their mother turns into something terrifying.",
-   "source": "https://www.themoviedb.org/movie/1122220"
-  },
-  {
-   "title": "Death Border",
-   "date": "2027-01-05",
-   "when": "",
-   "platform": "Digital (Chip Baker Films)",
-   "director": "Chip Baker",
-   "note": "This is America. Enter at your own risk.",
-   "source": "https://www.themoviedb.org/movie/1857573"
-  },
-  {
-   "title": "Crashout",
-   "date": "2027-01-24",
-   "when": "",
-   "platform": "No US date yet (Deadhouse Films)",
-   "director": "Nick Annas",
-   "note": "Stranded after a fatal car crash, three high school graduates fake a found footage film to bury their crime.",
-   "source": "https://www.themoviedb.org/movie/1579408"
-  },
-  {
-   "title": "Untitled Longlegs Film",
-   "date": "2028-01-14",
-   "when": "",
-   "platform": "Theaters (Phobos)",
-   "director": "Osgood Perkins",
-   "note": "Set in the Longlegs universe. Plot TBA.",
-   "source": "https://www.themoviedb.org/movie/1671441"
-  },
-  {
-   "title": "Bad Frequencies",
-   "date": "2027-03-01",
-   "when": "",
-   "platform": "No US date yet (Opal99 Film Productions)",
-   "director": "Grayce Anne Mosier & Kailin Rojas-Echeverria",
-   "note": "An Anthology of Horror",
-   "source": "https://www.themoviedb.org/movie/1828681"
+   "source": "https://www.themoviedb.org/movie/1313676"
   },
   {
    "title": "Resolution",
@@ -1245,6 +1119,69 @@
    "source": "https://www.themoviedb.org/movie/1866240"
   },
   {
+   "title": "Blair Witch Project",
+   "date": "2027-09-24",
+   "when": "",
+   "platform": "Theaters (Lionsgate)",
+   "director": "Dylan Clark",
+   "note": "A grieving family travels to the Black Hills Forest, where an attempt to say goodbye to their mother turns into something terrifying.",
+   "source": "https://www.themoviedb.org/movie/1122220"
+  },
+  {
+   "title": "Satan's Slaves 3: Origin",
+   "date": "2027-03-05",
+   "when": "",
+   "platform": "No US date yet (Rapi Films)",
+   "director": "Joko Anwar",
+   "note": "Some evils are older than fear.",
+   "source": "https://www.themoviedb.org/movie/1280095"
+  },
+  {
+   "title": "Vampyr",
+   "date": "2027-02-26",
+   "when": "",
+   "platform": "No US date yet (Maipo Film)",
+   "director": "Arild Fröhlich",
+   "note": "A struggling author, obsessed with Edvard Munch, finds himself on the verge of madness when he's dragged into a dangerous murder mystery...",
+   "source": "https://www.themoviedb.org/movie/1570733"
+  },
+  {
+   "title": "Gremlins 3",
+   "date": "2028-10-06",
+   "when": "",
+   "platform": "Theaters (Amblin Entertainment)",
+   "director": "Chris Columbus",
+   "note": "The third installment in the franchise. Plot TBA.",
+   "source": "https://www.themoviedb.org/movie/1423577"
+  },
+  {
+   "title": "The Third Parent",
+   "date": "2027-01-22",
+   "when": "",
+   "platform": "Theaters (Enfant Terrible Cinema)",
+   "director": "David Michaels",
+   "note": "Rule #2: Don't tell anyone about Tommy.",
+   "source": "https://www.themoviedb.org/movie/1206628"
+  },
+  {
+   "title": "Crashout",
+   "date": "2027-01-24",
+   "when": "",
+   "platform": "No US date yet (Deadhouse Films)",
+   "director": "Nick Annas",
+   "note": "Stranded after a fatal car crash, three high school graduates fake a found footage film to bury their crime.",
+   "source": "https://www.themoviedb.org/movie/1579408"
+  },
+  {
+   "title": "Blasphemous",
+   "date": "2027-09-23",
+   "when": "",
+   "platform": "No US date yet (Seven Bucks Productions)",
+   "director": "Luke Piotrowski",
+   "note": "Two clerics – a rookie priest and his devout mentor must transport a possessed young woman to a secure location for an exorcism. All...",
+   "source": "https://www.themoviedb.org/movie/1629795"
+  },
+  {
    "title": "Durma Bem",
    "date": "2027-10-31",
    "when": "",
@@ -1254,13 +1191,13 @@
    "source": "https://www.themoviedb.org/movie/1813632"
   },
   {
-   "title": "Wolf Creek: Legacy",
-   "date": "2027-03-19",
+   "title": "Sleepover",
+   "date": "2027-10-08",
    "when": "",
-   "platform": "Theaters (Universum International Media Networks)",
-   "director": "Sean Lahiff",
-   "note": "There will be blood.",
-   "source": "https://www.themoviedb.org/movie/347196"
+   "platform": "Theaters (Universal Pictures)",
+   "director": "Jacob Chase",
+   "note": "Billed as the \"quintessential sleepover nightmare\". Plot TBA.",
+   "source": "https://www.themoviedb.org/movie/1755624"
   },
   {
    "title": "Stree 3",
@@ -1281,121 +1218,40 @@
    "source": "https://www.themoviedb.org/movie/1873006"
   },
   {
-   "title": "Now Playing",
-   "date": "2026-12-31",
+   "title": "STAN",
+   "date": "2027-01-17",
    "when": "",
-   "platform": "No US date yet",
-   "director": "Denzel Noylander",
-   "note": "SUPPORT YOUR LOCAL CINEMA... OR ELSE.",
-   "source": "https://www.themoviedb.org/movie/1692623"
+   "platform": "No US date yet (Rowdy House)",
+   "director": "Lauren Dunitz",
+   "note": "Be careful who you STAN.",
+   "source": "https://www.themoviedb.org/movie/1664981"
   },
   {
-   "title": "Blasphemous",
-   "date": "2027-09-23",
+   "title": "Carnivotter",
+   "date": "2027-03-02",
    "when": "",
-   "platform": "No US date yet (Seven Bucks Productions)",
-   "director": "Luke Piotrowski",
-   "note": "Two clerics – a rookie priest and his devout mentor must transport a possessed young woman to a secure location for an exorcism. All...",
-   "source": "https://www.themoviedb.org/movie/1629795"
+   "platform": "No US date yet (SRS Cinema)",
+   "director": "Josh Graves",
+   "note": "When a group of old college friends reunite at a remote lakeside cabin, they quickly realize something is wrong—the forest is too quiet,...",
+   "source": "https://www.themoviedb.org/movie/1478348"
   },
   {
-   "title": "The Planets: Death of a Suburban Family",
-   "date": "2027-01-01",
+   "title": "Death Border",
+   "date": "2027-01-05",
    "when": "",
-   "platform": "Digital (SmokeyDog Entertainment)",
-   "director": "Dylan Anglin",
-   "note": "A young girl tells the story of her neighbors, a family with a father who believed the planets were disappearing. His fear grew worse,...",
-   "source": "https://www.themoviedb.org/movie/1678548"
+   "platform": "Digital (Chip Baker Films)",
+   "director": "Chip Baker",
+   "note": "This is America. Enter at your own risk.",
+   "source": "https://www.themoviedb.org/movie/1857573"
   },
   {
-   "title": "Eretomania",
-   "date": "2027-03-19",
+   "title": "Shakti Shalini",
+   "date": "2027-03-05",
    "when": "",
-   "platform": "No US date yet (Northem Production)",
-   "director": "Mathilde Ligodt Lindhjem",
-   "note": "Some love stories end with a restraining order.",
-   "source": "https://www.themoviedb.org/movie/1880403"
-  },
-  {
-   "title": "New Recruit: Haunted Military Hospital",
-   "date": "2026-12-30",
-   "when": "",
-   "platform": "No US date yet (STORYISLAND)",
-   "director": "Min Jin-ki",
-   "note": "Seeking a sweet escape, a group of rookie soldiers is admitted to what they believe is a paradise-like military hospital, only to...",
-   "source": "https://www.themoviedb.org/movie/1691865"
-  },
-  {
-   "title": "Seasons",
-   "date": "2027-11-12",
-   "when": "",
-   "platform": "Theaters (21 Laps Entertainment)",
-   "director": "Drew Hancock",
-   "note": "A husband and wife buy their dream ranch, only to discover the land is alive with ancient spirits, and that survival means submitting to...",
-   "source": "https://www.themoviedb.org/movie/727389"
-  },
-  {
-   "title": "Kanchana 4",
-   "date": "2027-04-14",
-   "when": "",
-   "platform": "No US date yet (Goldmines Telefilms)",
-   "director": "Raghava Lawrence",
+   "platform": "No US date yet (Maddock Films)",
+   "director": "Aditya Sarpotdar",
    "note": "",
-   "source": "https://www.themoviedb.org/movie/1313676"
-  },
-  {
-   "title": "Possession",
-   "date": "2027-06-11",
-   "when": "",
-   "platform": "Theaters (Icki Eneo Arlo)",
-   "director": "Parker Finn",
-   "note": "A remake of Andrzej Zulawski's 1981 cult horror. Plot TBA.",
-   "source": "https://www.themoviedb.org/movie/1303855"
-  },
-  {
-   "title": "Monitor",
-   "date": "2027-04-16",
-   "when": "",
-   "platform": "Theaters (Temple Hill Entertainment)",
-   "director": "Ryan Polly & Matt Black",
-   "note": "A social media moderator unleashes a deadly terror when she refuses to publish a cryptic video.",
-   "source": "https://www.themoviedb.org/movie/1381087"
-  },
-  {
-   "title": "What Happened to Doris?",
-   "date": "2027-01-28",
-   "when": "",
-   "platform": "No US date yet (GMT Films)",
-   "director": "Nick Simon",
-   "note": "In 1974, Culver City became the site of the most violent haunting in U.S. history.",
-   "source": "https://www.themoviedb.org/movie/1433027"
-  },
-  {
-   "title": "American Dollhouse",
-   "date": "2027-01-15",
-   "when": "",
-   "platform": "Digital (Roosevelt Film Lab)",
-   "director": "John Valley",
-   "note": "There are bad neighbors everywhere.",
-   "source": "https://www.themoviedb.org/movie/1616344"
-  },
-  {
-   "title": "Phallus Domesticus",
-   "date": "2027-01-30",
-   "when": "",
-   "platform": "No US date yet",
-   "director": "Kester Läufer & Alexander Peskador",
-   "note": "A love story.",
-   "source": "https://www.themoviedb.org/movie/1858218"
-  },
-  {
-   "title": "Skeletons",
-   "date": "2027-06-04",
-   "when": "",
-   "platform": "Theaters (Bad Robot)",
-   "director": "JT Mollner",
-   "note": "A young boy slowly begins to discover that his beloved parents are hiding a disturbing secret about his mother’s true nature.",
-   "source": "https://www.themoviedb.org/movie/1482214"
+   "source": "https://www.themoviedb.org/movie/1411089"
   },
   {
    "title": "Drag",
@@ -1407,211 +1263,13 @@
    "source": "https://www.themoviedb.org/movie/1451238"
   },
   {
-   "title": "INFORMED ENGAGED",
-   "date": "2027-01-01",
+   "title": "Skeletons",
+   "date": "2027-06-04",
    "when": "",
-   "platform": "Digital",
-   "director": "Ada Taylor & Zøë Wolfe",
-   "note": "You. Watch.",
-   "source": "https://www.themoviedb.org/movie/1571460"
-  },
-  {
-   "title": "Jerat",
-   "date": "2027-01-28",
-   "when": "",
-   "platform": "No US date yet (Starvision Plus)",
-   "director": "Riza Pahlevi",
-   "note": "Angga, a sound editor with hypersensitive hearing, is tasked with restoring audio from a forbidden 27-year-old recording. Unbeknownst to...",
-   "source": "https://www.themoviedb.org/movie/1820343"
-  },
-  {
-   "title": "Ghattada Bhoota",
-   "date": "2027-06-25",
-   "when": "",
-   "platform": "No US date yet (Square 84 Productions)",
-   "director": "Abhilash Shetty",
-   "note": "The film follows a deeply grounded human story that gradually unfolds into a world of mystery, folklore and the unexplained.",
-   "source": "https://www.themoviedb.org/movie/1759256"
-  },
-  {
-   "title": "They Know",
-   "date": "2027-04-16",
-   "when": "",
-   "platform": "Theaters (MRC)",
-   "director": "Bill Hader",
-   "note": "A divorced dad grows suspicious that his ex-wife is secretly dating a mysterious man who is having a strange influence on their children.",
-   "source": "https://www.themoviedb.org/movie/1635108"
-  },
-  {
-   "title": "What If We Kissed on the Operating Table",
-   "date": "2027-01-16",
-   "when": "",
-   "platform": "No US date yet (General Violence)",
-   "director": "Sydney Mills",
-   "note": "You are what she eats.",
-   "source": "https://www.themoviedb.org/movie/1764988"
-  },
-  {
-   "title": "The Land of Nod",
-   "date": "2027-01-24",
-   "when": "",
-   "platform": "No US date yet (A24)",
-   "director": "Kyle Edward Ball",
-   "note": "What did happen in Bedoven?",
-   "source": "https://www.themoviedb.org/movie/1378736"
-  },
-  {
-   "title": "Gak Masuk Akal",
-   "date": "2027-01-07",
-   "when": "",
-   "platform": "No US date yet (Leo Pictures)",
-   "director": "Deni Saputra",
-   "note": "#FilmGakMasukAkal",
-   "source": "https://www.themoviedb.org/movie/1770196"
-  },
-  {
-   "title": "Chamunda",
-   "date": "2027-12-03",
-   "when": "",
-   "platform": "No US date yet (Maddock Films)",
-   "director": "",
-   "note": "",
-   "source": "https://www.themoviedb.org/movie/1411090"
-  },
-  {
-   "title": "Sitora",
-   "date": "2027-01-22",
-   "when": "",
-   "platform": "No US date yet (Fangoria Studios)",
-   "director": "Diffan Sina Norman",
-   "note": "As development closes in on the Malay village of Kiambang, a young doctor’s arrival jeopardizes the community’s allegiance to both its...",
-   "source": "https://www.themoviedb.org/movie/848530"
-  },
-  {
-   "title": "Hollow",
-   "date": "2028-02-11",
-   "when": "",
-   "platform": "Theaters (Broken Road Productions)",
-   "director": "Lindsey Anderson Beer",
-   "note": "Based on the classic tale of the headless horseman who terrorizes a small town. Plot TBA.",
-   "source": "https://www.themoviedb.org/movie/986373"
-  },
-  {
-   "title": "Пиковая дама: Последнее желание",
-   "date": "2027-02-04",
-   "when": "",
-   "platform": "No US date yet",
-   "director": "Svyatoslav Podgayevsky",
-   "note": "Igor’s solitary routine is unexpectedly disrupted by the arrival of his ex-wife and their two children. While jokingly attempting to...",
-   "source": "https://www.themoviedb.org/movie/1802028"
-  },
-  {
-   "title": "News Bites",
-   "date": "2027-10-22",
-   "when": "",
-   "platform": "No US date yet",
-   "director": "Jeremy Wilkerson",
-   "note": "A Story to Sink Your Teath Into",
-   "source": "https://www.themoviedb.org/movie/1803699"
-  },
-  {
-   "title": "Blood Canvas",
-   "date": "2027-01-12",
-   "when": "",
-   "platform": "No US date yet (CJK Entertainment)",
-   "director": "Kim Jung-min",
-   "note": "",
-   "source": "https://www.themoviedb.org/movie/1614413"
-  },
-  {
-   "title": "Evil Dead Wrath",
-   "date": "2028-04-07",
-   "when": "",
-   "platform": "Theaters (Ghost House Pictures)",
-   "director": "Francis Galluppi",
-   "note": "Plot TBA. A prequel to the first film, set in 1972.",
-   "source": "https://www.themoviedb.org/movie/1280608"
-  },
-  {
-   "title": "Penghulu Setan",
-   "date": "2027-02-25",
-   "when": "",
-   "platform": "No US date yet (Dragon Motion Picture)",
-   "director": "Tondi Hasibuan",
-   "note": "In a remote village, Marni, Anto, and Lisa live in poverty and humiliation. They can’t even enjoy the simplest pleasures because they...",
-   "source": "https://www.themoviedb.org/movie/1517620"
-  },
-  {
-   "title": "Kill Room",
-   "date": "2027-03-15",
-   "when": "",
-   "platform": "No US date yet",
-   "director": "Mason Cade Packer",
-   "note": "“What did I hit? Is it dead?”",
-   "source": "https://www.themoviedb.org/movie/1782630"
-  },
-  {
-   "title": "The Legend of Turbo Granny",
-   "date": "2027-01-14",
-   "when": "",
-   "platform": "No US date yet (Mae Riang Film)",
-   "director": "Ekkachai Srivichai",
-   "note": "From a chilling legend on a road of terror.",
-   "source": "https://www.themoviedb.org/movie/1804022"
-  },
-  {
-   "title": "Mental Explosion",
-   "date": "2027-03-11",
-   "when": "",
-   "platform": "No US date yet",
-   "director": "",
-   "note": "Heads will roll",
-   "source": "https://www.themoviedb.org/movie/1765847"
-  },
-  {
-   "title": "Black Egg",
-   "date": "2027-01-25",
-   "when": "",
-   "platform": "No US date yet",
-   "director": "Gus Reed",
-   "note": "A couple's harrowing last encounter takes on a strange new life as an urban legend.",
-   "source": "https://www.themoviedb.org/movie/1748806"
-  },
-  {
-   "title": "The Lonely Woman",
-   "date": "2027-01-23",
-   "when": "",
-   "platform": "No US date yet (Spacemaker Productions)",
-   "director": "Jae Matthews & Augustus Muller",
-   "note": "Decades after witnessing her first love’s brutal death in a mountain tunnel, a lonely woman encounters a mysterious stranger who awakens...",
-   "source": "https://www.themoviedb.org/movie/1586969"
-  },
-  {
-   "title": "Quantic",
-   "date": "2027-03-31",
-   "when": "",
-   "platform": "No US date yet (Apollo Films)",
-   "director": "David Sarrio",
-   "note": "",
-   "source": "https://www.themoviedb.org/movie/1634963"
-  },
-  {
-   "title": "Beneran Horor",
-   "date": "2026-12-31",
-   "when": "",
-   "platform": "No US date yet (B7 Pictures)",
-   "director": "Anto Tanjung",
-   "note": "Joe, a film director, is shooting a horror movie on a remote island with his crew. A critical error, however, leads them to the wrong...",
-   "source": "https://www.themoviedb.org/movie/1605869"
-  },
-  {
-   "title": "The 100 Candles Game: Dark Mirror",
-   "date": "2027-01-14",
-   "when": "",
-   "platform": "No US date yet (Black Mandala)",
-   "director": "Carlos Goitia & Luciano Onetti",
-   "note": "Three friends gather inside an abandoned house to contact Mary, a missing friend they cannot forget. As they play the legendary 100...",
-   "source": "https://www.themoviedb.org/movie/1823081"
+   "platform": "Theaters (Bad Robot)",
+   "director": "JT Mollner",
+   "note": "A young boy slowly begins to discover that his beloved parents are hiding a disturbing secret about his mother’s true nature.",
+   "source": "https://www.themoviedb.org/movie/1482214"
   },
   {
    "title": "[uncut]",
@@ -1623,13 +1281,166 @@
    "source": "https://www.themoviedb.org/movie/1874992"
   },
   {
-   "title": "Siccîn X",
-   "date": "2027-05-14",
+   "title": "They Know",
+   "date": "2027-04-16",
    "when": "",
-   "platform": "No US date yet (Muhteşem Film)",
-   "director": "Alper Mestçi",
-   "note": "",
-   "source": "https://www.themoviedb.org/movie/1581443"
+   "platform": "Theaters (MRC)",
+   "director": "Bill Hader",
+   "note": "A divorced dad grows suspicious that his ex-wife is secretly dating a mysterious man who is having a strange influence on their children.",
+   "source": "https://www.themoviedb.org/movie/1635108"
+  },
+  {
+   "title": "Holy Father",
+   "date": "2027-01-16",
+   "when": "",
+   "platform": "Theaters",
+   "director": "Shravan Tiwari",
+   "note": "Father Isaac Wales, a seasoned exorcist, battles an ancient demon possessing Father Michael while investigating ritualistic murders....",
+   "source": "https://www.themoviedb.org/movie/1544948"
+  },
+  {
+   "title": "Possession",
+   "date": "2027-06-11",
+   "when": "",
+   "platform": "Theaters (Icki Eneo Arlo)",
+   "director": "Parker Finn",
+   "note": "A remake of Andrzej Zulawski's 1981 cult horror. Plot TBA.",
+   "source": "https://www.themoviedb.org/movie/1303855"
+  },
+  {
+   "title": "Bad Frequencies",
+   "date": "2027-03-01",
+   "when": "",
+   "platform": "No US date yet (Opal99 Film Productions)",
+   "director": "Grayce Anne Mosier & Kailin Rojas-Echeverria",
+   "note": "An Anthology of Horror",
+   "source": "https://www.themoviedb.org/movie/1828681"
+  },
+  {
+   "title": "The Planets: Death of a Suburban Family",
+   "date": "2027-01-01",
+   "when": "",
+   "platform": "Digital (SmokeyDog Entertainment)",
+   "director": "Dylan Anglin",
+   "note": "A young girl tells the story of her neighbors, a family with a father who believed the planets were disappearing. His fear grew worse,...",
+   "source": "https://www.themoviedb.org/movie/1678548"
+  },
+  {
+   "title": "Untitled Longlegs Film",
+   "date": "2028-01-14",
+   "when": "",
+   "platform": "Theaters (Phobos)",
+   "director": "Osgood Perkins",
+   "note": "Set in the Longlegs universe. Plot TBA.",
+   "source": "https://www.themoviedb.org/movie/1671441"
+  },
+  {
+   "title": "Seasons",
+   "date": "2027-11-12",
+   "when": "",
+   "platform": "Theaters (21 Laps Entertainment)",
+   "director": "Drew Hancock",
+   "note": "A husband and wife buy their dream ranch, only to discover the land is alive with ancient spirits, and that survival means submitting to...",
+   "source": "https://www.themoviedb.org/movie/727389"
+  },
+  {
+   "title": "Hollow",
+   "date": "2028-02-11",
+   "when": "",
+   "platform": "Theaters (Broken Road Productions)",
+   "director": "Lindsey Anderson Beer",
+   "note": "Based on the classic tale of the headless horseman who terrorizes a small town. Plot TBA.",
+   "source": "https://www.themoviedb.org/movie/986373"
+  },
+  {
+   "title": "Wolf Creek: Legacy",
+   "date": "2027-03-19",
+   "when": "",
+   "platform": "Theaters (Universum International Media Networks)",
+   "director": "Sean Lahiff",
+   "note": "There will be blood.",
+   "source": "https://www.themoviedb.org/movie/347196"
+  },
+  {
+   "title": "Eretomania",
+   "date": "2027-03-19",
+   "when": "",
+   "platform": "No US date yet (Northem Production)",
+   "director": "Mathilde Ligodt Lindhjem",
+   "note": "Some love stories end with a restraining order.",
+   "source": "https://www.themoviedb.org/movie/1880403"
+  },
+  {
+   "title": "Monitor",
+   "date": "2027-04-16",
+   "when": "",
+   "platform": "Theaters (Temple Hill Entertainment)",
+   "director": "Ryan Polly & Matt Black",
+   "note": "A social media moderator unleashes a deadly terror when she refuses to publish a cryptic video.",
+   "source": "https://www.themoviedb.org/movie/1381087"
+  },
+  {
+   "title": "New Recruit: Haunted Military Hospital",
+   "date": "2026-12-30",
+   "when": "",
+   "platform": "No US date yet (STORYISLAND)",
+   "director": "Min Jin-ki",
+   "note": "Seeking a sweet escape, a group of rookie soldiers is admitted to what they believe is a paradise-like military hospital, only to...",
+   "source": "https://www.themoviedb.org/movie/1691865"
+  },
+  {
+   "title": "What Happened to Doris?",
+   "date": "2027-01-28",
+   "when": "",
+   "platform": "No US date yet (GMT Films)",
+   "director": "Nick Simon",
+   "note": "In 1974, Culver City became the site of the most violent haunting in U.S. history.",
+   "source": "https://www.themoviedb.org/movie/1433027"
+  },
+  {
+   "title": "Now Playing",
+   "date": "2026-12-31",
+   "when": "",
+   "platform": "No US date yet",
+   "director": "Denzel Noylander",
+   "note": "SUPPORT YOUR LOCAL CINEMA... OR ELSE.",
+   "source": "https://www.themoviedb.org/movie/1692623"
+  },
+  {
+   "title": "Beneran Horor",
+   "date": "2026-12-31",
+   "when": "",
+   "platform": "No US date yet (B7 Pictures)",
+   "director": "Anto Tanjung",
+   "note": "Joe, a film director, is shooting a horror movie on a remote island with his crew. A critical error, however, leads them to the wrong...",
+   "source": "https://www.themoviedb.org/movie/1605869"
+  },
+  {
+   "title": "Evil Dead Wrath",
+   "date": "2028-04-07",
+   "when": "",
+   "platform": "Theaters (Ghost House Pictures)",
+   "director": "Francis Galluppi",
+   "note": "Plot TBA. A prequel to the first film, set in 1972.",
+   "source": "https://www.themoviedb.org/movie/1280608"
+  },
+  {
+   "title": "Jerat",
+   "date": "2027-01-28",
+   "when": "",
+   "platform": "No US date yet (Starvision Plus)",
+   "director": "Riza Pahlevi",
+   "note": "Angga, a sound editor with hypersensitive hearing, is tasked with restoring audio from a forbidden 27-year-old recording. Unbeknownst to...",
+   "source": "https://www.themoviedb.org/movie/1820343"
+  },
+  {
+   "title": "Penghulu Setan",
+   "date": "2027-02-25",
+   "when": "",
+   "platform": "No US date yet (Dragon Motion Picture)",
+   "director": "Tondi Hasibuan",
+   "note": "In a remote village, Marni, Anto, and Lisa live in poverty and humiliation. They can’t even enjoy the simplest pleasures because they...",
+   "source": "https://www.themoviedb.org/movie/1517620"
   },
   {
    "title": "Ugly Cry",
@@ -1641,6 +1452,51 @@
    "source": "https://www.themoviedb.org/movie/1500774"
   },
   {
+   "title": "Blood Canvas",
+   "date": "2027-01-12",
+   "when": "",
+   "platform": "No US date yet (CJK Entertainment)",
+   "director": "Kim Jung-min",
+   "note": "",
+   "source": "https://www.themoviedb.org/movie/1614413"
+  },
+  {
+   "title": "Sitora",
+   "date": "2027-01-22",
+   "when": "",
+   "platform": "No US date yet (Fangoria Studios)",
+   "director": "Diffan Sina Norman",
+   "note": "As development closes in on the Malay village of Kiambang, a young doctor’s arrival jeopardizes the community’s allegiance to both its...",
+   "source": "https://www.themoviedb.org/movie/848530"
+  },
+  {
+   "title": "American Dollhouse",
+   "date": "2027-01-15",
+   "when": "",
+   "platform": "Digital (Roosevelt Film Lab)",
+   "director": "John Valley",
+   "note": "There are bad neighbors everywhere.",
+   "source": "https://www.themoviedb.org/movie/1616344"
+  },
+  {
+   "title": "The 100 Candles Game: Dark Mirror",
+   "date": "2027-01-14",
+   "when": "",
+   "platform": "No US date yet (Black Mandala)",
+   "director": "Carlos Goitia & Luciano Onetti",
+   "note": "Three friends gather inside an abandoned house to contact Mary, a missing friend they cannot forget. As they play the legendary 100...",
+   "source": "https://www.themoviedb.org/movie/1823081"
+  },
+  {
+   "title": "The Legend of Turbo Granny",
+   "date": "2027-01-14",
+   "when": "",
+   "platform": "No US date yet (Mae Riang Film)",
+   "director": "Ekkachai Srivichai",
+   "note": "From a chilling legend on a road of terror.",
+   "source": "https://www.themoviedb.org/movie/1804022"
+  },
+  {
    "title": "shuteye",
    "date": "2027-10-29",
    "when": "",
@@ -1650,13 +1506,13 @@
    "source": "https://www.themoviedb.org/movie/1202568"
   },
   {
-   "title": "Molepeople",
-   "date": "2027-08-27",
+   "title": "What If We Kissed on the Operating Table",
+   "date": "2027-01-16",
    "when": "",
-   "platform": "Theaters (Paramount Primal)",
-   "director": "Ben Wheatley",
-   "note": "One man’s nightmarish descent into the abandoned tunnels beneath the streets of New York City, where a twisted society lurks.",
-   "source": "https://www.themoviedb.org/movie/1380718"
+   "platform": "No US date yet (General Violence)",
+   "director": "Sydney Mills",
+   "note": "You are what she eats.",
+   "source": "https://www.themoviedb.org/movie/1764988"
   },
   {
    "title": "Visitation",
@@ -1668,103 +1524,85 @@
    "source": "https://www.themoviedb.org/movie/1075981"
   },
   {
-   "title": "The Wolf Will Tear Your Immaculate Hands",
-   "date": "2027-06-04",
-   "when": "",
-   "platform": "No US date yet (Resolve Media)",
-   "director": "Nathalie Álvarez Mesén",
-   "note": "A British widower in the 1880s Pacific Northwest hires a Native American governess, educated in a Christian mission school, to teach his...",
-   "source": "https://www.themoviedb.org/movie/1594896"
-  },
-  {
-   "title": "Brides",
-   "date": "2027-01-21",
-   "when": "",
-   "platform": "No US date yet (FilmNation Entertainment)",
-   "director": "Chloe Okuno",
-   "note": "While vacationing in Italy in 1961, Sally Bishop and her husband become stranded at a remote villa run by a mysterious count and a...",
-   "source": "https://www.themoviedb.org/movie/1380088"
-  },
-  {
-   "title": "Ningsih: Dendam Arwah Penghuni Pabrik Tahu",
-   "date": "2027-01-07",
-   "when": "",
-   "platform": "No US date yet (MVP Pictures)",
-   "director": "Anggy Umbara",
-   "note": "A long-simmering grudge, hidden beneath the cold atmosphere of the tofu factory, is now ready to be avenged!  Who is Ningsih, really?...",
-   "source": "https://www.themoviedb.org/movie/1358215"
-  },
-  {
-   "title": "Westchester 5",
-   "date": "2027-01-27",
+   "title": "News Bites",
+   "date": "2027-10-22",
    "when": "",
    "platform": "No US date yet",
-   "director": "Rodger Woodruff III",
-   "note": "Years ago, led by a core group of five young Black Muslim men known as the Westchester 5, a radical leftist political organization makes...",
-   "source": "https://www.themoviedb.org/movie/1846216"
+   "director": "Jeremy Wilkerson",
+   "note": "A Story to Sink Your Teath Into",
+   "source": "https://www.themoviedb.org/movie/1803699"
   },
   {
-   "title": "God Killed Them All",
-   "date": "2027-10-31",
+   "title": "Phallus Domesticus",
+   "date": "2027-01-30",
    "when": "",
-   "platform": "Theaters (BEAM OF LIGHT)",
-   "director": "Jack Henry Calverley",
-   "note": "Can Dreams Be Conjured? Can You Hope to Dream a Dream and You Dream It?",
-   "source": "https://www.themoviedb.org/movie/1459933"
+   "platform": "No US date yet",
+   "director": "Kester Läufer & Alexander Peskador",
+   "note": "A love story.",
+   "source": "https://www.themoviedb.org/movie/1858218"
   },
   {
-   "title": "Incidents of Intimacy",
-   "date": "2028-01-07",
+   "title": "Buried Secrets",
+   "date": "2027-02-09",
    "when": "",
-   "platform": "No US date yet (Zentropa Entertainments)",
-   "director": "Jesper Just",
-   "note": "A woman unable to acknowledge and access her own feelings constructs intimacy by stealing from people instead of getting close to them....",
-   "source": "https://www.themoviedb.org/movie/1798163"
+   "platform": "No US date yet (Full Moon Features)",
+   "director": "Brooks Davis",
+   "note": "Some secrets should stay burried",
+   "source": "https://www.themoviedb.org/movie/1644213"
   },
   {
-   "title": "The Art of Deception",
-   "date": "2027-03-01",
+   "title": "Quantic",
+   "date": "2027-03-31",
    "when": "",
-   "platform": "No US date yet (TDE Films)",
-   "director": "Diamond Batiste",
-   "note": "A struggling freelance artisan is seduced by a world-renowned sculptor, but must fight for her life when she discovers he is a serial...",
-   "source": "https://www.themoviedb.org/movie/1853300"
-  },
-  {
-   "title": "Untitled 'The Mandela Catalogue' Film",
-   "date": "2028-06-09",
-   "when": "",
-   "platform": "Theaters (Amblin Entertainment)",
-   "director": "Alex Kister",
-   "note": "Mandela County, Wisconsin is invaded by shape-shifting, nearly immortal creatures called Alternates, led by a false depiction of the...",
-   "source": "https://www.themoviedb.org/movie/1724991"
-  },
-  {
-   "title": "Cannibal Kitchen",
-   "date": "2028-05-08",
-   "when": "",
-   "platform": "No US date yet (Sardonics Anonymous)",
-   "director": "David Yanovich",
-   "note": "It's a... a...",
-   "source": "https://www.themoviedb.org/movie/1739043"
-  },
-  {
-   "title": "Slasher Trash",
-   "date": "2027-01-26",
-   "when": "",
-   "platform": "No US date yet (CreatorVC)",
-   "director": "Michael Gingold",
-   "note": "From no-budget backyard productions to endearing cult favorites, SLASHER TRASH will dive into the campy, DIY spirit that made slashers...",
-   "source": "https://www.themoviedb.org/movie/1517847"
-  },
-  {
-   "title": "Naked inside the box",
-   "date": "2027-02-28",
-   "when": "",
-   "platform": "No US date yet (Human Film  International)",
-   "director": "Alessandra Carlesi & Nicola Barnaba",
+   "platform": "No US date yet (Apollo Films)",
+   "director": "David Sarrio",
    "note": "",
-   "source": "https://www.themoviedb.org/movie/1809138"
+   "source": "https://www.themoviedb.org/movie/1634963"
+  },
+  {
+   "title": "The Land of Nod",
+   "date": "2027-01-24",
+   "when": "",
+   "platform": "No US date yet (A24)",
+   "director": "Kyle Edward Ball",
+   "note": "What did happen in Bedoven?",
+   "source": "https://www.themoviedb.org/movie/1378736"
+  },
+  {
+   "title": "INFORMED ENGAGED",
+   "date": "2027-01-01",
+   "when": "",
+   "platform": "Digital",
+   "director": "Ada Taylor & Zøë Wolfe",
+   "note": "You. Watch.",
+   "source": "https://www.themoviedb.org/movie/1571460"
+  },
+  {
+   "title": "Gak Masuk Akal",
+   "date": "2027-01-07",
+   "when": "",
+   "platform": "No US date yet (Leo Pictures)",
+   "director": "Deni Saputra",
+   "note": "#FilmGakMasukAkal",
+   "source": "https://www.themoviedb.org/movie/1770196"
+  },
+  {
+   "title": "Black Egg",
+   "date": "2027-01-25",
+   "when": "",
+   "platform": "No US date yet",
+   "director": "Gus Reed",
+   "note": "A couple's harrowing last encounter takes on a strange new life as an urban legend.",
+   "source": "https://www.themoviedb.org/movie/1748806"
+  },
+  {
+   "title": "Ghattada Bhoota",
+   "date": "2027-06-25",
+   "when": "",
+   "platform": "No US date yet (Square 84 Productions)",
+   "director": "Abhilash Shetty",
+   "note": "The film follows a deeply grounded human story that gradually unfolds into a world of mystery, folklore and the unexplained.",
+   "source": "https://www.themoviedb.org/movie/1759256"
   },
   {
    "title": "Bloodsuckers",
@@ -1776,6 +1614,114 @@
    "source": "https://www.themoviedb.org/movie/1509733"
   },
   {
+   "title": "Siccîn X",
+   "date": "2027-05-14",
+   "when": "",
+   "platform": "No US date yet (Muhteşem Film)",
+   "director": "Alper Mestçi",
+   "note": "",
+   "source": "https://www.themoviedb.org/movie/1581443"
+  },
+  {
+   "title": "Westchester 5",
+   "date": "2027-01-27",
+   "when": "",
+   "platform": "No US date yet",
+   "director": "Rodger Woodruff III",
+   "note": "Years ago, led by a core group of five young Black Muslim men known as the Westchester 5, a radical leftist political organization makes...",
+   "source": "https://www.themoviedb.org/movie/1846216"
+  },
+  {
+   "title": "The Possession at Gladstone Manor",
+   "date": "2027-02-02",
+   "when": "",
+   "platform": "Digital (Umbrella Entertainment)",
+   "director": "K. Asher Levin",
+   "note": "Jamie Black investigates her mother's disappearance at Gladstone Manor by taking the same job. After uncovering evidence that her mother...",
+   "source": "https://www.themoviedb.org/movie/1293255"
+  },
+  {
+   "title": "Brides",
+   "date": "2027-01-21",
+   "when": "",
+   "platform": "No US date yet (FilmNation Entertainment)",
+   "director": "Chloe Okuno",
+   "note": "While vacationing in Italy in 1961, Sally Bishop and her husband become stranded at a remote villa run by a mysterious count and a...",
+   "source": "https://www.themoviedb.org/movie/1380088"
+  },
+  {
+   "title": "Mental Explosion",
+   "date": "2027-03-11",
+   "when": "",
+   "platform": "No US date yet",
+   "director": "",
+   "note": "Heads will roll",
+   "source": "https://www.themoviedb.org/movie/1765847"
+  },
+  {
+   "title": "Heart Eyes 2",
+   "date": "2028-02-04",
+   "when": "",
+   "platform": "Theaters (Paramount Pictures)",
+   "director": "Josh Ruben",
+   "note": "The sequel to the 2025 film. Plot TBA.",
+   "source": "https://www.themoviedb.org/movie/1625381"
+  },
+  {
+   "title": "Molepeople",
+   "date": "2027-08-27",
+   "when": "",
+   "platform": "Theaters (Paramount Primal)",
+   "director": "Ben Wheatley",
+   "note": "One man’s nightmarish descent into the abandoned tunnels beneath the streets of New York City, where a twisted society lurks.",
+   "source": "https://www.themoviedb.org/movie/1380718"
+  },
+  {
+   "title": "Пиковая дама: Последнее желание",
+   "date": "2027-02-04",
+   "when": "",
+   "platform": "No US date yet",
+   "director": "Svyatoslav Podgayevsky",
+   "note": "Igor’s solitary routine is unexpectedly disrupted by the arrival of his ex-wife and their two children. While jokingly attempting to...",
+   "source": "https://www.themoviedb.org/movie/1802028"
+  },
+  {
+   "title": "Naked inside the box",
+   "date": "2027-02-28",
+   "when": "",
+   "platform": "No US date yet (Human Film  International)",
+   "director": "Alessandra Carlesi & Nicola Barnaba",
+   "note": "",
+   "source": "https://www.themoviedb.org/movie/1809138"
+  },
+  {
+   "title": "Chamunda",
+   "date": "2027-12-03",
+   "when": "",
+   "platform": "No US date yet (Maddock Films)",
+   "director": "",
+   "note": "",
+   "source": "https://www.themoviedb.org/movie/1411090"
+  },
+  {
+   "title": "Ningsih: Dendam Arwah Penghuni Pabrik Tahu",
+   "date": "2027-01-07",
+   "when": "",
+   "platform": "No US date yet (MVP Pictures)",
+   "director": "Anggy Umbara",
+   "note": "A long-simmering grudge, hidden beneath the cold atmosphere of the tofu factory, is now ready to be avenged!  Who is Ningsih, really?...",
+   "source": "https://www.themoviedb.org/movie/1358215"
+  },
+  {
+   "title": "Sihr",
+   "date": "2027-01-14",
+   "when": "",
+   "platform": "No US date yet",
+   "director": "Olzhas Ibraev",
+   "note": "Successful businessman Dulat lives with his wife, Aliya, and their daughter, Ainur. But beneath the family's picture-perfect exterior...",
+   "source": "https://www.themoviedb.org/movie/1876592"
+  },
+  {
    "title": "Devout",
    "date": "2027-01-01",
    "when": "",
@@ -1785,22 +1731,76 @@
    "source": "https://www.themoviedb.org/movie/1772926"
   },
   {
-   "title": "Gacha: Cycle World",
-   "date": "2027-02-19",
+   "title": "Ghost Soldiers",
+   "date": "2027-12-02",
    "when": "",
-   "platform": "No US date yet (BABEL LABEL)",
-   "director": "Hayato Sone",
-   "note": "Rinko Amano, a popular influencer, was tormented both physically and mentally by the ghost of her father, slander on social media, and a...",
-   "source": "https://www.themoviedb.org/movie/1788769"
+   "platform": "No US date yet (Kum Kub Nang Co.,Ltd.)",
+   "director": "Puttipong Nakthong",
+   "note": "Amidst a hail of bullets and the flames of war, the Thai soldiers with hearts of steel from the Black Panthers Division must awaken...",
+   "source": "https://www.themoviedb.org/movie/1785785"
   },
   {
-   "title": "Upiro",
-   "date": "2027-02-19",
+   "title": "Bloody Summer",
+   "date": "2027-10-25",
    "when": "",
-   "platform": "No US date yet (El Ojo Mecánico)",
-   "director": "Oscar Martín",
-   "note": "DRINK, FOR THIS IS MY BLOOD",
-   "source": "https://www.themoviedb.org/movie/1486020"
+   "platform": "No US date yet",
+   "director": "Yanis Evrard",
+   "note": "In the summer of 2027, a group of friends goes on vacation to a camp in the heart of the forest, but when a masked killer appears, their...",
+   "source": "https://www.themoviedb.org/movie/1753163"
+  },
+  {
+   "title": "Bloodrite",
+   "date": "2027-01-22",
+   "when": "",
+   "platform": "No US date yet (Sure Look Productions)",
+   "director": "Baz Black & Emma Ray",
+   "note": "Four estranged cousins reunite at a remote Finnish cabin to settle their grandfather's will, but as a snowstorm traps them inside,...",
+   "source": "https://www.themoviedb.org/movie/1874674"
+  },
+  {
+   "title": "Kill Room",
+   "date": "2027-03-15",
+   "when": "",
+   "platform": "No US date yet",
+   "director": "Mason Cade Packer",
+   "note": "“What did I hit? Is it dead?”",
+   "source": "https://www.themoviedb.org/movie/1782630"
+  },
+  {
+   "title": "The Wolf Will Tear Your Immaculate Hands",
+   "date": "2027-06-04",
+   "when": "",
+   "platform": "No US date yet (Resolve Media)",
+   "director": "Nathalie Álvarez Mesén",
+   "note": "A British widower in the 1880s Pacific Northwest hires a Native American governess, educated in a Christian mission school, to teach his...",
+   "source": "https://www.themoviedb.org/movie/1594896"
+  },
+  {
+   "title": "Limerence",
+   "date": "2026-12-31",
+   "when": "",
+   "platform": "Theaters (Movie Ate My Family)",
+   "director": "Anna Scholl",
+   "note": "It's a Grand Gesture...",
+   "source": "https://www.themoviedb.org/movie/1702398"
+  },
+  {
+   "title": "Fatima",
+   "date": "2027-01-07",
+   "when": "",
+   "platform": "No US date yet (Langit Pictures Indonesia)",
+   "director": "Ginanti Rona",
+   "note": "A dedicated Islamic exorcist navigating a barrage of terrifying supernatural disturbances must confront her deepest spiritual...",
+   "source": "https://www.themoviedb.org/movie/1770195"
+  },
+  {
+   "title": "Gladys",
+   "date": "2028-09-08",
+   "when": "",
+   "platform": "Theaters (New Line Cinema)",
+   "director": "",
+   "note": "A prequel to the 2025 film Weapons, telling the backstory of the parasitic witch Aunt Gladys. Plot TBA.",
+   "source": "https://www.themoviedb.org/movie/1529266"
   },
   {
    "title": "They Follow",
